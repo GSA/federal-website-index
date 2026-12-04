@@ -44,15 +44,16 @@ preprodradsidp.acf.gov,TRUE
 radsidp.acf.gov,TRUE
 shepherd.otip.acf.gov,TRUE
 stage.liheappm.acf.gov,TRUE
+acl.gov,TRUE
 agid.acl.gov,TRUE
 ak20.acl.gov,TRUE
 ak21.acl.gov,TRUE
 ak3.acl.gov,TRUE
 ak6.acl.gov,TRUE
 ak7.acl.gov,TRUE
-acl.gov,TRUE
 apstarc.acl.gov,TRUE
 poopspagestorage.z13.web.core.windows.net,TRUE
+dial.acl.gov,TRUE
 ejcc.acl.gov,TRUE
 eldercare.acl.gov,TRUE
 elderjustice.acl.gov,TRUE
@@ -65,7 +66,6 @@ natc.acl.gov,TRUE
 ncapps.acl.gov,TRUE
 ncler.acl.gov,TRUE
 norc.acl.gov,TRUE
-oaaps-pilot.acl.gov,TRUE
 olderindians.acl.gov,TRUE
 pfs2.acl.gov,TRUE
 pgw1.acl.gov,TRUE
@@ -204,7 +204,9 @@ pcornomination.ahrq.gov,TRUE
 pcornominationtest.ahrq.gov,TRUE
 pharmacyhealthliteracy.ahrq.gov,TRUE
 preventiveservices.ahrq.gov,TRUE
+psnet.ahrq.gov,TRUE
 pso.ahrq.gov,TRUE
+qualityindicators.ahrq.gov,TRUE
 qualitymeasures.ahrq.gov,TRUE
 search.ahrq.gov,TRUE
 sopsdatabase.ahrq.gov,TRUE
@@ -238,6 +240,7 @@ share.america.gov,TRUE
 americanmemory.gov,TRUE
 account.americorps.gov,TRUE
 americorps.gov,TRUE
+data.americorps.gov,TRUE
 learn.americorps.gov,TRUE
 my.americorps.gov,TRUE
 promote.americorps.gov,TRUE
@@ -323,7 +326,6 @@ jamf-pro-repo.anl.gov,TRUE
 jlse.anl.gov,TRUE
 lbsm16.alcf.anl.gov,TRUE
 lcfcrypto.anl.gov,TRUE
-lcls.aps.anl.gov,TRUE
 lcrc.anl.gov,TRUE
 leepsummit.anl.gov,TRUE
 libanswers.anl.gov,TRUE
@@ -373,6 +375,7 @@ pl.ecit.anl.gov,TRUE
 proteomes5.bio.anl.gov,TRUE
 psyduck.gss.anl.gov,TRUE
 publications.anl.gov,TRUE
+public-search.anl.gov,TRUE
 raas.anl.gov,TRUE
 raas.gss.anl.gov,TRUE
 redirect.anl.gov,TRUE
@@ -637,6 +640,7 @@ innovation.army.mil,TRUE
 iperms.hrc.army.mil,TRUE
 ipps-a.army.mil,TRUE
 irav.safety.army.mil,TRUE
+iwrlibrary.sec.usace.army.mil,TRUE
 jalbtcx.usace.army.mil,TRUE
 jecop.usace.army.mil,TRUE
 jpeoaa.army.mil,TRUE
@@ -689,7 +693,7 @@ ribits.ops.usace.army.mil,TRUE
 mvr.usace.army.mil,TRUE
 rms.usace.army.mil,TRUE
 rodriguez.amedd.army.mil,TRUE
-rsm.usace.army.mil,TRUE
+experience.arcgis.com,TRUE
 safety.army.mil,TRUE
 safetynet.safety.army.mil,TRUE
 sc.devcom.army.mil,TRUE
@@ -827,11 +831,9 @@ atf.gov,TRUE
 socrata.com,TRUE
 edit2.atf.gov,TRUE
 edit.atf.gov,TRUE
-eforms.atf.gov,TRUE
-etrace.atf.gov,TRUE
 felezcheck.atf.gov,TRUE
 fflezcheck.atf.gov,TRUE
-ness.atf.gov,TRUE
+nessapptest.atf.gov,TRUE
 nesstest.atf.gov,TRUE
 regulations.atf.gov,TRUE
 aviationweather.gov,TRUE
@@ -853,12 +855,10 @@ videotraining.bbg.gov,TRUE
 voaselector.bbg.gov,TRUE
 consumerfinance.gov,TRUE
 bea.gov,TRUE
-bea.gov,TRUE
 ctxsson.bea.gov,TRUE
 search.bea.gov,TRUE
 sts.bea.gov,TRUE
-benefeds.gov,TRUE
-usa.gov,TRUE
+bea.gov,TRUE
 ssa.gov,TRUE
 bep.gov,TRUE
 stg2.bep.gov,TRUE
@@ -871,6 +871,7 @@ enh.qa.bidenlibrary.gov,TRUE
 sme.qa.bidenlibrary.gov,TRUE
 uscurrency.gov,TRUE
 biomassboard.gov,TRUE
+fbibiospecs.fbi.gov,TRUE
 rd.usda.gov,TRUE
 reproductivehealthservices.gov,TRUE
 cars.bis.gov,TRUE
@@ -911,6 +912,7 @@ wildhorsesonline.blm.gov,TRUE
 bls.gov,TRUE
 blscompdata.bls.gov,TRUE
 blscompdatat.bls.gov,TRUE
+blsmon1.bls.gov,TRUE
 cesdata.bls.gov,TRUE
 cesdatat.bls.gov,TRUE
 download.bls.gov,TRUE
@@ -1009,8 +1011,10 @@ www2.fed.bop.gov,TRUE
 access1.bpa.gov,TRUE
 access2.bpa.gov,TRUE
 access.bpa.gov,TRUE
+access.test.bpa.gov,TRUE
 bpa.gov,TRUE
 mypc.bpa.gov,TRUE
+mypcpiv.bpa.gov,TRUE
 cbfish.org,TRUE
 qa.cbfish.org,TRUE
 srdocuments.bpa.gov,TRUE
@@ -1082,10 +1086,9 @@ chornobyltissuebank-qa.cancer.gov,TRUE
 chtn.cancer.gov,TRUE
 cide.ccr.cancer.gov,TRUE
 cisnet.cancer.gov,TRUE
-class.cancer.gov,TRUE
+clinicalcommons-stage.ccdi.cancer.gov,TRUE
 clinicaltrialsapi.cancer.gov,TRUE
 clinicaltrialsapi-prod.cancer.gov,TRUE
-clinicaltrialsapi-staging.cancer.gov,TRUE
 clinomics.ccr.cancer.gov,TRUE
 crtp.ccr.cancer.gov,TRUE
 epidataplatforms.cancer.gov,TRUE
@@ -1118,6 +1121,7 @@ epi.grants.cancer.gov,TRUE
 docs.gdc.cancer.gov,TRUE
 downloadgwas.cancer.gov,TRUE
 drpseq.cancer.gov,TRUE
+dtp.cancer.gov,TRUE
 edrn.cancer.gov,TRUE
 emblem.cancer.gov,TRUE
 events.cancer.gov,TRUE
@@ -1125,6 +1129,7 @@ evs.nci.nih.gov,TRUE
 evsexplore.semantics.cancer.gov,TRUE
 forgedb.cancer.gov,TRUE
 frederick.cancer.gov,TRUE
+fundedresearch.cancer.gov,TRUE
 service.cancer.gov,TRUE
 gbnci.cancer.gov,TRUE
 gdc.cancer.gov,TRUE
@@ -1136,6 +1141,7 @@ globalcxca.cancer.gov,TRUE
 hints.cancer.gov,TRUE
 hub.datacommons.cancer.gov,TRUE
 hub-stage.datacommons.cancer.gov,TRUE
+iam.cancer.gov,TRUE
 icdgenie.cancer.gov,TRUE
 identity.cancer.gov,TRUE
 indagent.cancer.gov,TRUE
@@ -1152,6 +1158,7 @@ maap.ccr.cancer.gov,TRUE
 maps.cancer.gov,TRUE
 marrowfailure.cancer.gov,TRUE
 matchfold.cancer.gov,TRUE
+methylscape.ccr.cancer.gov,TRUE
 metrics.cancer.gov,TRUE
 modac.cancer.gov,TRUE
 moleculartargets.ccdi.cancer.gov,TRUE
@@ -1175,14 +1182,14 @@ oams.proteomics.cancer.gov,TRUE
 ostr.ccr.cancer.gov,TRUE
 pcl-proteomics.cancer.gov,TRUE
 prescancerpanel.cancer.gov,TRUE
-pdc-docs.cancer.gov,TRUE
 pdmdb.cancer.gov,TRUE
+portal.gdc.cancer.gov,TRUE
 portals.dceg.cancer.gov,TRUE
 ppb.cancer.gov,TRUE
 prescancerpanel-dev-acsf.cancer.gov,TRUE
 prescancerpanel-prod-acsf.cancer.gov,TRUE
 prescancerpanel-test-acsf.cancer.gov,TRUE
-progressreport.cancer.gov,TRUE
+proteomic.datacommons.cancer.gov,TRUE
 psd.cancer.gov,TRUE
 radiationcalculators.cancer.gov,TRUE
 rasopathies.cancer.gov,TRUE
@@ -1203,12 +1210,12 @@ sbir-prod-acsf.cancer.gov,TRUE
 sbir-test-acsf.cancer.gov,TRUE
 sclccelllines.cancer.gov,TRUE
 auth.ncats.nih.gov,TRUE
-seerdataaccess.cancer.gov,TRUE
 shared.semantics.cancer.gov,TRUE
 sip.evs.cancer.gov,TRUE
 specimens.cancer.gov,TRUE
 staging.seer.cancer.gov,TRUE
 statecancerprofiles.cancer.gov,TRUE
+grants.gov,TRUE
 studycatalog.cancer.gov,TRUE
 studycatalog-stage.cancer.gov,TRUE
 survivalstatstools.cancer.gov,TRUE
@@ -1245,6 +1252,7 @@ al126.cap.gov,TRUE
 al134.cap.gov,TRUE
 al135.cap.gov,TRUE
 al200.cap.gov,TRUE
+area051.wawg.cap.gov,TRUE
 arlingtonflyin.wawg.cap.gov,TRUE
 arwg.cap.gov,TRUE
 azwg.cap.gov,TRUE
@@ -1333,7 +1341,6 @@ mowg.cap.gov,TRUE
 mswg.cap.gov,TRUE
 mtrainier.cap.gov,TRUE
 mtwg.cap.gov,TRUE
-natcapwg.cap.gov,TRUE
 nbb.cap.gov,TRUE
 ncr.cap.gov,TRUE
 ncwg.cap.gov,TRUE
@@ -1420,12 +1427,15 @@ wywg.cap.gov,TRUE
 cap.mil,TRUE
 capnhq.gov,TRUE
 elearning.capnhq.gov,TRUE
+casl.gov,TRUE
 efiling.uscourts.cavc.gov,TRUE
 m.uscourts.cavc.gov,TRUE
 uscourts.cavc.gov,TRUE
 cbca.gov,TRUE
 cbo.gov,TRUE
+ace-accounts.cbp.gov,TRUE
 ace-accounts-d3.cbp.gov,TRUE
+ace-accounts-sat.cbp.gov,TRUE
 ace.cbp.gov,TRUE
 ace-d3.cbp.gov,TRUE
 ace-d6.cbp.gov,TRUE
@@ -1434,19 +1444,14 @@ awt.cbp.gov,TRUE
 awt.qa.cbp.gov,TRUE
 cbp.gov,TRUE
 bwt.cbp.gov,TRUE
-cbpcomplaints.cbp.gov,TRUE
-cbpworkforce.cbp.gov,TRUE
-eallegations.cbp.gov,TRUE
-login.cbp.gov,TRUE
 edit.cbp.gov,TRUE
 edit-preview.cbp.gov,TRUE
 edit.staging.cbp.gov,TRUE
 edit.testint.cbp.gov,TRUE
 eisavpn.cbp.gov,TRUE
-careers.cbp.gov,TRUE
-erulings.cbp.gov,TRUE
 help.cbp.gov,TRUE
-iprr.cbp.gov,TRUE
+helpspanish.cbp.gov,TRUE
+iprs.cbp.gov,TRUE
 preview.cbp.gov,TRUE
 rsp.cbp.gov,TRUE
 rulings.cbp.gov,TRUE
@@ -1465,6 +1470,7 @@ archive.cdc.gov,TRUE
 arinvestments.cdc.gov,TRUE
 arpsp.cdc.gov,TRUE
 artreporting.cdc.gov,TRUE
+atsdr.cdc.gov,TRUE
 auth-stg.cdc.gov,TRUE
 cdi.cdc.gov,TRUE
 chronicdata.cdc.gov,TRUE
@@ -1478,19 +1484,17 @@ diabetespath2prevention.cdc.gov,TRUE
 dprp.cdc.gov,TRUE
 dprpdataportal.cdc.gov,TRUE
 dsmes-portal.cdc.gov,TRUE
+dsmes-program-locator.cdc.gov,TRUE
 dvppartnersportal.cdc.gov,TRUE
 dvppartnersportalstage.cdc.gov,TRUE
 atsdr.cdc.gov,TRUE
 ephtracking.cdc.gov,TRUE
-ephtracking.glb.cdc.gov,TRUE
 epiinfosecurewebsurvey.cdc.gov,TRUE
 etrack.cdc.gov,TRUE
 finddoxypep.cdc.gov,TRUE
 ftp.cdc.gov,TRUE
 fundingprofiles.cdc.gov,TRUE
 gettested.cdc.gov,TRUE
-atsdr.cdc.gov,TRUE
-hdsbpc.cdc.gov,TRUE
 heart-stroke-atlas.cdc.gov,TRUE
 hehr.cdc.gov,TRUE
 hehrstage.cdc.gov,TRUE
@@ -1502,6 +1506,7 @@ mets.cdc.gov,TRUE
 microbenet.cdc.gov,TRUE
 mpoxvaccine.cdc.gov,TRUE
 mvpiccs-viz.cdc.gov,TRUE
+mvpiccs-viz.glb.cdc.gov,TRUE
 nationaldppcsc.cdc.gov,TRUE
 nccd.cdc.gov,TRUE
 ndc.services.cdc.gov,TRUE
@@ -1509,7 +1514,6 @@ ndpp-ops-center.cdc.gov,TRUE
 nfr.cdc.gov,TRUE
 nfrtest.cdc.gov,TRUE
 npcrcss.cdc.gov,TRUE
-npin.cdc.gov,TRUE
 npp.cdc.gov,TRUE
 npp.glb.cdc.gov,TRUE
 nppt.cdc.gov,TRUE
@@ -1532,7 +1536,8 @@ reach.cdc.gov,TRUE
 saml.cdc.gov,TRUE
 search.cdc.gov,TRUE
 search-origin.cdc.gov,TRUE
-snapshot2024.atsdr.cdc.gov,TRUE
+shi.cdc.gov,TRUE
+snapshot2024atsdr.cdc.gov,TRUE
 sso.cdc.gov,TRUE
 stacks.cdc.gov,TRUE
 stage.npcrcss.cdc.gov,TRUE
@@ -1550,7 +1555,6 @@ vaccinecodeset.cdc.gov,TRUE
 vetoviolence.cdc.gov,TRUE
 webappx.cdc.gov,TRUE
 webdev.techlab.cdc.gov,TRUE
-wisqars.cdc.gov,TRUE
 wisqars.glb.cdc.gov,TRUE
 wisqars-viz.cdc.gov,TRUE
 wonder.cdc.gov,TRUE
@@ -1559,6 +1563,7 @@ www2c.cdc.gov,TRUE
 www2.cdc.gov,TRUE
 wwwns.cdc.gov,TRUE
 yourdiabetescompass.cdc.gov,TRUE
+youthonline.cdc.gov,TRUE
 yrbs-analysis.cdc.gov,TRUE
 amis.cdfifund.gov,TRUE
 cdfifund.gov,TRUE
@@ -1566,11 +1571,11 @@ councils.gov,TRUE
 cecc.gov,TRUE
 cendi.gov,TRUE
 centurion.census.gov,TRUE
-census.gov,TRUE
 bds.explorer.ces.census.gov,TRUE
 bhs.econ.census.gov,TRUE
 broadcast.census.gov,TRUE
 cbb.census.gov,TRUE
+census.gov,TRUE
 coil.census.gov,TRUE
 data.census.gov,TRUE
 ecorr.stage.it.census.gov,TRUE
@@ -1655,6 +1660,7 @@ staging.niccs.cisa.gov,TRUE
 testint.cisa.gov,TRUE
 vulnerabilities.cisa.gov,TRUE
 citap.gov,TRUE
+usa.gov,TRUE
 cde.ucr.cjis.gov,TRUE
 cjis.gov,TRUE
 efts.cjis.gov,TRUE
@@ -1736,7 +1742,6 @@ dev-onrr-frontend.app.cloud.gov,TRUE
 digital-gov-drupal-prod.app.cloud.gov,TRUE
 digitalgov.sitesusa.app.cloud.gov,TRUE
 digital-gov-static-prod.app.cloud.gov,TRUE
-doi-extractives-data.app.cloud.gov,TRUE
 elg-search-tools-dev.app.cloud.gov,TRUE
 fac-preview.app.cloud.gov,TRUE
 fac-prod.app.cloud.gov,TRUE
@@ -1846,7 +1851,6 @@ panthers.app.cloud.gov,TRUE
 api.fdic.gov,TRUE
 api.data.gov,TRUE
 pfabankfindui-n.app.cloud.gov,TRUE
-pfabankfindui-q.app.cloud.gov,TRUE
 pfabankui-d.app.cloud.gov,TRUE
 pfabankui-q.app.cloud.gov,TRUE
 pic-demo-auth.app.cloud.gov,TRUE
@@ -1920,6 +1924,7 @@ eua.cms.gov,TRUE
 euadev.cms.gov,TRUE
 euaval.cms.gov,TRUE
 eus.cms.gov,TRUE
+maximusferp.my.site.com,TRUE
 fm-impl0.insuranceoversight.cms.gov,TRUE
 fm-impl1a.insuranceoversight.cms.gov,TRUE
 fm-prod.insuranceoversight.cms.gov,TRUE
@@ -1929,6 +1934,7 @@ fm-test2.insuranceoversight.cms.gov,TRUE
 github.test.cms.gov,TRUE
 harp.cms.gov,TRUE
 hiosgateway.cms.gov,TRUE
+test.idp.idm.cms.gov,TRUE
 hiostestgateway.cms.gov,TRUE
 hiosvalgateway.cms.gov,TRUE
 hpms.cms.gov,TRUE
@@ -1983,6 +1989,7 @@ mtf.helpdesk.cms.gov,TRUE
 offcycle.cms.gov,TRUE
 offcycle.edit.cms.gov,TRUE
 onemac.cms.gov,TRUE
+openpaymentsdata.cms.gov,TRUE
 openpayments-system.cms.gov,TRUE
 openpayments.system.cms.gov,TRUE
 openpaymentssystem.cms.gov,TRUE
@@ -2022,7 +2029,6 @@ test2.cms.gov,TRUE
 test.bluebutton.cms.gov,TRUE
 test.cms.gov,TRUE
 test.developer.cms.gov,TRUE
-test.idp.idm.cms.gov,TRUE
 test.hub.cms.gov,TRUE
 testoffcycle.cms.gov,TRUE
 test-qualitynet.cms.gov,TRUE
@@ -2049,6 +2055,7 @@ code.mil,TRUE
 coldcaserecords.gov,TRUE
 collegedrinkingprevention.gov,TRUE
 content.collegedrinkingprevention.gov,TRUE
+nces.ed.gov,TRUE
 2001-2009.commerce.gov,TRUE
 2010-2014.commerce.gov,TRUE
 2014-2017.commerce.gov,TRUE
@@ -2058,6 +2065,7 @@ data.commerce.gov,TRUE
 list.commerce.gov,TRUE
 remoteapps.eas.commerce.gov,TRUE
 search.commerce.gov,TRUE
+space.commerce.gov,TRUE
 comptrollerofthecurrency.gov,TRUE
 api.congress.gov,TRUE
 bioguide.congress.gov,TRUE
@@ -2068,6 +2076,7 @@ lda.congress.gov,TRUE
 govinfo.gov,TRUE
 login.max.gov,TRUE
 connect.gov,TRUE
+apps.conservation.gov,TRUE
 conservation.gov,TRUE
 complaint.consumerfinance.gov,TRUE
 files.consumerfinance.gov,TRUE
@@ -2083,7 +2092,6 @@ register.consumersentinel.gov,TRUE
 consumidor.gov,TRUE
 sam.gov,TRUE
 copyright.gov,TRUE
-help.copyright.gov,TRUE
 copyright.gov,TRUE
 publicrecords.copyright.gov,TRUE
 search.copyright.gov,TRUE
@@ -2114,10 +2122,10 @@ crs.gov,TRUE
 csb.gov,TRUE
 csce.gov,TRUE
 csosa-vpn.csosa.gov,TRUE
+cssbmb.gov,TRUE
 ac.cto.mil,TRUE
 stib.cto.mil,TRUE
 rt.cto.mil,TRUE
-cttso.gov,TRUE
 cuidadodesalud.gov,TRUE
 ayudalocal.dev.cuidadodesalud.gov,TRUE
 ayudalocal.imp.cuidadodesalud.gov,TRUE
@@ -2169,7 +2177,6 @@ harvest.data.gov,TRUE
 inventory.data.gov,TRUE
 stage.api.data.gov,TRUE
 strategy.data.gov,TRUE
-dataprivacyframework.gov,TRUE
 ems.dc3on.gov,TRUE
 securityawareness.dcsa.mil,TRUE
 dctc.mil,TRUE
@@ -2451,7 +2458,6 @@ edit-preview.disasterassistance.gov,TRUE
 edit.staging.disasterassistance.gov,TRUE
 preview.disasterassistance.gov,TRUE
 staging.disasterassistance.gov,TRUE
-diu.mil,TRUE
 amps1.dla.mil,TRUE
 business.dla.mil,TRUE
 login-legacy.dla.mil,TRUE
@@ -2536,6 +2542,7 @@ cairstrain.doe.gov,TRUE
 nepa.gov,TRUE
 cid.doe.gov,TRUE
 citrixmgn-rs.netl.doe.gov,TRUE
+citrixpgh-rs.netl.doe.gov,TRUE
 contacts.jgi.doe.gov,TRUE
 ctsedwweb.ee.doe.gov,TRUE
 damal.doe.gov,TRUE
@@ -2714,6 +2721,7 @@ savingmatters.dol.gov,TRUE
 seaportal.dol.gov,TRUE
 searchappeals.dol.gov,TRUE
 seasonaljobs.dol.gov,TRUE
+section14c.dol.gov,TRUE
 sem.dol.gov,TRUE
 staging.blog.dol.gov,TRUE
 staging.dol.gov,TRUE
@@ -2725,6 +2733,7 @@ training.deeoic.dol.gov,TRUE
 training.dlhwc.dol.gov,TRUE
 training.dmp.dol.gov,TRUE
 training.ecomp.dol.gov,TRUE
+training.owcp.dol.gov,TRUE
 training.owcp.industrypartners.dol.gov,TRUE
 unemployment.dev.pace.dol.gov,TRUE
 unemployment.prod.pace.dol.gov,TRUE
@@ -3004,6 +3013,7 @@ gsa.gov,TRUE
 udall.gov,TRUE
 projects.ecr.gov,TRUE
 beta.eda.gov,TRUE
+eda.gov,TRUE
 search.eda.gov,TRUE
 sfgrants.eda.gov,TRUE
 21apr.ed.gov,TRUE
@@ -3048,6 +3058,7 @@ dr.msix.ed.gov,TRUE
 easie.communities.ed.gov,TRUE
 sa.ed.gov,TRUE
 eddataexpress.stage.ed.gov,TRUE
+edfacts.communities.ed.gov,TRUE
 ed.gov,TRUE
 ies.ed.gov,TRUE
 edpass.ed.gov,TRUE
@@ -3088,8 +3099,6 @@ sso.naep.ed.gov,TRUE
 naepq.naep.ed.gov,TRUE
 nationalblueribbonschools.ed.gov,TRUE
 nationsreportcard.gov,TRUE
-ncela.ed.gov,TRUE
-nces.ed.gov,TRUE
 nche.ed.gov,TRUE
 ncrtm.ed.gov,TRUE
 neglected-delinquent.ed.gov,TRUE
@@ -3099,6 +3108,7 @@ nslds.ed.gov,TRUE
 nsldsfap.ed.gov,TRUE
 nsldstraining.ed.gov,TRUE
 ocrcas.ed.gov,TRUE
+ocrdata.ed.gov,TRUE
 oese.ed.gov,TRUE
 oha.ed.gov,TRUE
 oig.ed.gov,TRUE
@@ -3127,6 +3137,7 @@ tech.ed.gov,TRUE
 testcape.nationalblueribbonschools.ed.gov,TRUE
 testfsaesb.ed.gov,TRUE
 testliaison.nationalblueribbonschools.ed.gov,TRUE
+testnslds.ed.gov,TRUE
 testportal.nationalblueribbonschools.ed.gov,TRUE
 testsa.ed.gov,TRUE
 testscreening.nationalblueribbonschools.ed.gov,TRUE
@@ -3194,7 +3205,6 @@ eexuat.employeeexpress.gov,TRUE
 employeeexpress.gov,TRUE
 test.employeeexpress.gov,TRUE
 uat.employeeexpress.gov,TRUE
-employer.gov,TRUE
 dhs.empowhr.gov,TRUE
 train.empowhr.gov,TRUE
 usda.empowhr.gov,TRUE
@@ -3209,8 +3219,6 @@ dart.loanprograms.energy.gov,TRUE
 apps1.eere.energy.gov,TRUE
 apps2.eere.energy.gov,TRUE
 apps.transcom.energy.gov,TRUE
-arpa-e.energy.gov,TRUE
-arpa-e-epic.energy.gov,TRUE
 arpa-e-foa.energy.gov,TRUE
 asr.science.energy.gov,TRUE
 basc.pnnl.gov,TRUE
@@ -3224,7 +3232,6 @@ cleancities.energy.gov,TRUE
 cyberfire.energy.gov,TRUE
 directives.nnsa.energy.gov,TRUE
 docs.amsc.energy.gov,TRUE
-doe417.energy.gov,TRUE
 doeic.science.energy.gov,TRUE
 eams-auth.oneid.energy.gov,TRUE
 eere-exchange.energy.gov,TRUE
@@ -3238,6 +3245,7 @@ exchange.energy.gov,TRUE
 exsitu.wipp.energy.gov,TRUE
 federalfleets.energy.gov,TRUE
 fempcentral.energy.gov,TRUE
+genesis.energy.gov,TRUE
 genomicscience.energy.gov,TRUE
 gocompetition.energy.gov,TRUE
 h2new.energy.gov,TRUE
@@ -3264,7 +3272,6 @@ page.energy.gov,TRUE
 pamsexternalhelp.science.energy.gov,TRUE
 pamsjira.science.energy.gov,TRUE
 pamspublic.science.energy.gov,TRUE
-pantex.energy.gov,TRUE
 ppsftp.wipp.energy.gov,TRUE
 ornl.gov,TRUE
 rampac.energy.gov,TRUE
@@ -3287,6 +3294,7 @@ dfcme.ondcp.eop.gov,TRUE
 19january2017snapshot.epa.gov,TRUE
 19january2021snapshot.epa.gov,TRUE
 19january2025snapshot.epa.gov,TRUE
+3dhrs.epa.gov,TRUE
 wamssoprd.epa.gov,TRUE
 epa.gov,TRUE
 app.epa.gov,TRUE
@@ -3311,18 +3319,21 @@ cfpub1.epa.gov,TRUE
 cfpub2.epa.gov,TRUE
 cfpub.epa.gov,TRUE
 chemview.epa.gov,TRUE
-cleanairnortheast.epa.gov,TRUE
 clearinghouse.epa.gov,TRUE
+clmapper.epa.gov,TRUE
 cmdp.epa.gov,TRUE
 cmdpservice.epa.gov,TRUE
 coastalcondition.epa.gov,TRUE
 council.epa.gov,TRUE
 cpardpub.epa.gov,TRUE
 cumulis.epa.gov,TRUE
+cwa401a2notifications.epa.gov,TRUE
 cwns.epa.gov,TRUE
 cyan.epa.gov,TRUE
 data.epa.gov,TRUE
+dis.epa.gov,TRUE
 easey.epa.gov,TRUE
+echo.epa.gov,TRUE
 edap.epa.gov,TRUE
 efile.epa.gov,TRUE
 emts.epa.gov,TRUE
@@ -3367,7 +3378,6 @@ icras.epa.gov,TRUE
 icrasprd.epa.gov,TRUE
 iwaste.epa.gov,TRUE
 java.epa.gov,TRUE
-lew.epa.gov,TRUE
 lookforwatersense.epa.gov,TRUE
 map22.epa.gov,TRUE
 map23.epa.gov,TRUE
@@ -3410,7 +3420,6 @@ sdwis.epa.gov,TRUE
 search.epa.gov,TRUE
 seatool.epa.gov,TRUE
 securefoia.epa.gov,TRUE
-seqapass.epa.gov,TRUE
 sgita.epa.gov,TRUE
 shiny.epa.gov,TRUE
 sor.epa.gov,TRUE
@@ -3425,7 +3434,6 @@ trim.epa.gov,TRUE
 trimewebmod.epa.gov,TRUE
 tscaguideme.epa.gov,TRUE
 ttx.epa.gov,TRUE
-udr.epa.gov,TRUE
 ves.epa.gov,TRUE
 vgpenoi.epa.gov,TRUE
 vmcardinal.epa.gov,TRUE
@@ -3524,7 +3532,6 @@ jobs.faa.gov,TRUE
 laanc-api.faa.gov,TRUE
 laas.tc.faa.gov,TRUE
 labcapabilities.npn.faa.gov,TRUE
-lldb.tc.faa.gov,TRUE
 nasstatus.faa.gov,TRUE
 ndpjira.faa.gov,TRUE
 ndpuat.faa.gov,TRUE
@@ -3566,17 +3573,14 @@ usas.faa.gov,TRUE
 vdrp.faa.gov,TRUE
 waas.faa.gov,TRUE
 waivers.faa.gov,TRUE
-weathercams.faa.gov,TRUE
+wbpp.faa.gov,TRUE
 webdatasheet.faa.gov,TRUE
 webfcr.faa.gov,TRUE
-wildlife.faa.gov,TRUE
 wmtscheduler.faa.gov,TRUE
 wmtschedulertest.faa.gov,TRUE
 preprod.faasafety.gov,TRUE
 facadatabase.gov,TRUE
 app.fac.gov,TRUE
-fai.gov,TRUE
-login.fai.gov,TRUE
 fan.gov,TRUE
 efile.fara.gov,TRUE
 efileqa.fara.gov,TRUE
@@ -3733,6 +3737,7 @@ poca-public.fda.gov,TRUE
 precision.fda.gov,TRUE
 preprod.fda.gov,TRUE
 wvpn-svc-w2.fda.gov,TRUE
+safetyreporting.fda.gov,TRUE
 safetyreporting.preprod.fda.gov,TRUE
 timp-ccid.fda.gov,TRUE
 timp-ccid-mig.fda.gov,TRUE
@@ -3767,6 +3772,7 @@ etsq.fdic.gov,TRUE
 extstsp.fdic.gov,TRUE
 household-survey-d.fdic.gov,TRUE
 household-survey.fdic.gov,TRUE
+household-survey-q.fdic.gov,TRUE
 household-survey-s.fdic.gov,TRUE
 nonbank.fdicconnect.fdic.gov,TRUE
 playmoneysmart.fdic.gov,TRUE
@@ -3886,7 +3892,6 @@ uat-floodmaps.msc.fema.gov,TRUE
 uat-hazards.msc.fema.gov,TRUE
 uat-msc.msc.fema.gov,TRUE
 webteamtraining.fema.gov,TRUE
-cms.ferc.gov,TRUE
 cmsstage.ferc.gov,TRUE
 ferc.gov,TRUE
 data.ferc.gov,TRUE
@@ -3934,6 +3939,7 @@ bsaefiling-sandbox.fincen.gov,TRUE
 edit.fincen.gov,TRUE
 fincen.gov,TRUE
 stg2.fincen.gov,TRUE
+findtreatment.gov,TRUE
 firecode.gov,TRUE
 firenet.gov,TRUE
 fmsf2.firenet.gov,TRUE
@@ -3943,7 +3949,6 @@ firescience.gov,TRUE
 5x5.firstnet.gov,TRUE
 enterpriseregistration.firstnet.gov,TRUE
 firstnet.gov,TRUE
-firstrespondertraining.gov,TRUE
 fisheries.noaa.gov,TRUE
 fitness.gov,TRUE
 search.fitness.gov,TRUE
@@ -4002,6 +4007,7 @@ pingprod.fnal.gov:9031,TRUE
 pingprod.fnal.gov,TRUE
 bigdataexpress.fnal.gov,TRUE
 cad.fnal.gov,TRUE
+inside.fnal.gov,TRUE
 cdf.fnal.gov,TRUE
 cdf-radmon.fnal.gov,TRUE
 computing.fnal.gov,TRUE
@@ -4011,10 +4017,9 @@ connie-docdb.fnal.gov,TRUE
 contractorassurance.fnal.gov,TRUE
 cybersecurity-atwork.fnal.gov,TRUE
 cybersecurity.fnal.gov,TRUE
-darkside-docdb.fnal.gov,TRUE
 dbweb0.fnal.gov,TRUE
 decam.fnal.gov,TRUE
-des-docdb.fnal.gov,TRUE
+des.fnal.gov,TRUE
 despec-docdb.fnal.gov,TRUE
 detectors.fnal.gov,TRUE
 directorate-docdb.fnal.gov,TRUE
@@ -4027,7 +4032,6 @@ education.fnal.gov,TRUE
 emarketplace.fnal.gov,TRUE
 emergingtechnologies.fnal.gov,TRUE
 emop.fnal.gov,TRUE
-engineering.fnal.gov,TRUE
 eshq.fnal.gov,TRUE
 esh-dev.fnal.gov,TRUE
 esh-int.fnal.gov,TRUE
@@ -4035,12 +4039,11 @@ events.fnal.gov,TRUE
 eworkhub.fnal.gov,TRUE
 fast.fnal.gov,TRUE
 fermilinux.fnal.gov,TRUE
+fermipoint.fnal.gov,TRUE
 fermireporting.fnal.gov,TRUE
 fermiworks.fnal.gov,TRUE
 isd.fnal.gov,TRUE
 fnal.gov,TRUE
-lss.fnal.gov,TRUE
-www-apex.fnal.gov,TRUE
 fop.fnal.gov,TRUE
 fpd.fnal.gov,TRUE
 fspa.fnal.gov,TRUE
@@ -4063,7 +4066,6 @@ ieqnet.fnal.gov,TRUE
 if-docdb.fnal.gov,TRUE
 ilc.fnal.gov,TRUE
 indico.fnal.gov,TRUE
-inside.fnal.gov,TRUE
 inteng.fnal.gov,TRUE
 internships.fnal.gov,TRUE
 isd-atwork.fnal.gov,TRUE
@@ -4072,12 +4074,14 @@ ktev.fnal.gov,TRUE
 uslarp.org,TRUE
 lartpc-docdb.fnal.gov,TRUE
 lbne2-docdb.fnal.gov,TRUE
+lbnf-dune.fnal.gov,TRUE
 ldapmaint1.fnal.gov,TRUE
 library.fnal.gov,TRUE
 linux1.fnal.gov,TRUE
 listserv.fnal.gov,TRUE
 lms.fnal.gov,TRUE
 lpc.fnal.gov,TRUE
+lss.fnal.gov,TRUE
 magis.fnal.gov,TRUE
 map.fnal.gov,TRUE
 microboone.fnal.gov,TRUE
@@ -4089,11 +4093,13 @@ mu2e.fnal.gov,TRUE
 mu2emag-docdb.fnal.gov,TRUE
 muon.fnal.gov,TRUE
 muon-g-2.fnal.gov,TRUE
+net.fnal.gov,TRUE
 neutrinophysics.fnal.gov,TRUE
 neutrinos.fnal.gov,TRUE
 news.fnal.gov,TRUE
 nova-docdb.fnal.gov,TRUE
 novaexperiment.fnal.gov,TRUE
+novafnal-docdb.fnal.gov,TRUE
 npc.fnal.gov,TRUE
 ntn.fnal.gov,TRUE
 nustec.fnal.gov,TRUE
@@ -4128,7 +4134,7 @@ seaquest-docdb.fnal.gov,TRUE
 security.fnal.gov,TRUE
 fermi.servicenowservices.com,TRUE
 snap-docdb.fnal.gov,TRUE
-sqmscenter.fnal.gov,TRUE
+spinquest.fnal.gov,TRUE
 supercdms-docdb.fnal.gov,TRUE
 sustainability.fnal.gov,TRUE
 synergia.fnal.gov,TRUE
@@ -4152,6 +4158,7 @@ v-site-fcc2-1-outside.fnal.gov,TRUE
 v-site-gcca-1-outside.fnal.gov,TRUE
 webreq.fnal.gov,TRUE
 wirecap.fnal.gov,TRUE
+www-apex.fnal.gov,TRUE
 www-bdees.fnal.gov,TRUE
 www-bdnew.fnal.gov,TRUE
 www-boone.fnal.gov,TRUE
@@ -4164,11 +4171,13 @@ www-e815.fnal.gov,TRUE
 www-ese.fnal.gov,TRUE
 www-finesse.fnal.gov,TRUE
 www-lc.fnal.gov,TRUE
+www-minimax.fnal.gov,TRUE
 www-mipp.fnal.gov,TRUE
 www-numi.fnal.gov,TRUE
 www-ppd.fnal.gov,TRUE
 www-rhvd.fnal.gov,TRUE
 www-root.fnal.gov,TRUE
+www-selex.fnal.gov,TRUE
 www-ssch.fnal.gov,TRUE
 www-star.fnal.gov,TRUE
 www-tdserver1.fnal.gov,TRUE
@@ -4221,7 +4230,6 @@ visitort.frb.gov,TRUE
 frtib.gov,TRUE
 minutes.frtib.gov,TRUE
 frtr.gov,TRUE
-fsafeds.gov,TRUE
 fsd.gov,TRUE
 tstservice.fsd.gov,TRUE
 home.treasury.gov,TRUE
@@ -4290,6 +4298,7 @@ innovations.gao.gov,TRUE
 pab.gao.gov,TRUE
 genome.gov,TRUE
 biamaps.geoplatform.gov,TRUE
+geoplatform.gov,TRUE
 kb.geoplatform.gov,TRUE
 stac.geoplatform.gov,TRUE
 stg-kb.geoplatform.gov,TRUE
@@ -4345,7 +4354,6 @@ governmentdesign.gpo.gov,TRUE
 financialdocuments.gpo.gov,TRUE
 frwebgate.access.gpo.gov,TRUE
 govbooktalk.gpo.gov,TRUE
-gpo.gov,TRUE
 memberguide.gpo.gov,TRUE
 orders.gpo.gov,TRUE
 permanent.access.gpo.gov,TRUE
@@ -4361,7 +4369,6 @@ dev.simpler.grants.gov,TRUE
 files.simpler.grants.gov,TRUE
 forum.simpler.grants.gov,TRUE
 grantor1.teams.simpler.grants.gov,TRUE
-grants.gov,TRUE
 sgg1.teams.simpler.grants.gov,TRUE
 sgg2.teams.simpler.grants.gov,TRUE
 sgg3.teams.simpler.grants.gov,TRUE
@@ -4422,7 +4429,6 @@ advantage.gsa.gov,TRUE
 auth.gsa.gov,TRUE
 open.gsa.gov,TRUE
 art.gsa.gov,TRUE
-ask.gsa.gov,TRUE
 asset.fleet-stg.fcs.gsa.gov,TRUE
 assist.gsa.gov,TRUE
 d2d.gsa.gov,TRUE
@@ -4430,7 +4436,6 @@ buy.gsa.gov,TRUE
 mfalogin.fas.gsa.gov,TRUE
 catalog.gsa.gov,TRUE
 cic.gsa.gov,TRUE
-cmls.gsa.gov,TRUE
 coe.gsa.gov,TRUE
 conexus-cert.gsa.gov,TRUE
 conexus.gsa.gov,TRUE
@@ -4438,6 +4443,7 @@ content.gsaadvantage.fas.gsa.gov,TRUE
 dhsadvantage.gsa.gov,TRUE
 digitalcorps.gsa.gov,TRUE
 disposal.gsa.gov,TRUE
+ebuy.gsa.gov,TRUE
 ectran.fas.gsa.gov,TRUE
 eis-public-pricer.eos.gsa.gov,TRUE
 nsobs.fasbilling.gsa.gov,TRUE
@@ -4497,9 +4503,7 @@ smartpay-stg.gsa.gov,TRUE
 spdatawarehouse.gsa.gov,TRUE
 staging.d2d.gsa.gov,TRUE
 staging.srp.fas.gsa.gov,TRUE
-tmss.gsa.gov,TRUE
 tmss.preprod-acqit.helix.gsa.gov,TRUE
-topsbill.ftsbilling.gsa.gov,TRUE
 training.smartpay.gsa.gov,TRUE
 training-stg.smartpay.gsa.gov,TRUE
 tscportal.fas.gsa.gov,TRUE
@@ -4633,7 +4637,6 @@ uat0.mcr.api.healthcare.gov,TRUE
 uat0.ses.api.healthcare.gov,TRUE
 vpn.aws.healthcare.gov,TRUE
 ddod.healthdata.gov,TRUE
-healthdata.gov,TRUE
 odphp.health.gov,TRUE
 health.gov,TRUE
 healthit.gov,TRUE
@@ -4682,6 +4685,7 @@ insights.healthit.gov,TRUE
 isp.healthit.gov,TRUE
 isp-uat.healthit.gov,TRUE
 ldap.dcdt31.healthit.gov,TRUE
+oncprojectracking.healthit.gov,TRUE
 oncprojectracking-stg.healthit.gov,TRUE
 playbook.healthit.gov,TRUE
 afrims.health.mil,TRUE
@@ -4788,6 +4792,7 @@ collider-aut.cms.hhs.gov,TRUE
 collider-remote.cms.hhs.gov,TRUE
 connect.acf.hhs.gov,TRUE
 peerta.acf.hhs.gov,TRUE
+cwoutcomes.acf.hhs.gov,TRUE
 dab.efile.hhs.gov,TRUE
 das.hhs.gov,TRUE
 dcdservicedesk.hhs.gov,TRUE
@@ -4818,6 +4823,7 @@ fnmsform.hhs.gov,TRUE
 forms.iglb.oig.hhs.gov,TRUE
 forms.oig.hhs.gov,TRUE
 fpar.opa.hhs.gov,TRUE
+geospatial.hhs.gov,TRUE
 gis.hhs.gov,TRUE
 hclsig.thinkculturalhealth.hhs.gov,TRUE
 hhscap.hhs.gov,TRUE
@@ -4835,12 +4841,13 @@ int.fedhub.hhs.gov,TRUE
 intranet.hhs.gov,TRUE
 int.xms.hhs.gov,TRUE
 juntossipodemos.hhs.gov,TRUE
+map.acf.hhs.gov,TRUE
 mfa-staging.thinkculturalhealth.hhs.gov,TRUE
 millionhearts.hhs.gov,TRUE
 minorityhealth.hhs.gov,TRUE
 mrc.hhs.gov,TRUE
-mrc-stage.hhs.gov,TRUE
 ms-cms.cfsrportal.acf.hhs.gov,TRUE
+osdbu.hhs.gov,TRUE
 nccan.acf.hhs.gov,TRUE
 ncsacw-ta.acf.hhs.gov,TRUE
 ncvhs.hhs.gov,TRUE
@@ -4857,9 +4864,9 @@ oig.hhs.gov,TRUE
 oms.cfsrportal.acf.hhs.gov,TRUE
 onegrants.hhs.gov,TRUE
 onepoundatatime.hhs.gov,TRUE
+opa.hhs.gov,TRUE
 oralhealth.thinkculturalhealth.hhs.gov,TRUE
 ori.hhs.gov,TRUE
-osdbu.hhs.gov,TRUE
 pages.connect.hhs.gov,TRUE
 pecos.cms.hhs.gov,TRUE
 preventionservices.acf.hhs.gov,TRUE
@@ -4873,7 +4880,6 @@ remote.cloud.hhs.gov,TRUE
 reports.cfsrportal.acf.hhs.gov,TRUE
 respondere-learn.hhs.gov,TRUE
 rhy-hmis.acf.hhs.gov,TRUE
-safetyreporting.fda.gov,TRUE
 sandbox.accelerate.hhs.gov,TRUE
 search1.hhs.gov,TRUE
 search.betobaccofree.hhs.gov,TRUE
@@ -4915,7 +4921,6 @@ tinyurl.digitalmedia.hhs.gov,TRUE
 tips.oig.hhs.gov,TRUE
 tppevidencereview.aspe.hhs.gov,TRUE
 training.cfsrportal.acf.hhs.gov,TRUE
-training.learning.hhs.gov,TRUE
 transfer.oig.hhs.gov,TRUE
 treatments.hhs.gov,TRUE
 ucportal.acf.hhs.gov,TRUE
@@ -4925,7 +4930,6 @@ verilog.hhs.gov,TRUE
 view.connect.hhs.gov,TRUE
 wcdams.hhs.gov,TRUE
 wcdsso.cloud.hhs.gov,TRUE
-webinar.cms.hhs.gov,TRUE
 webinarcqauth1.cms.hhs.gov,TRUE
 webinarcqpub1.cms.hhs.gov,TRUE
 wecandothis.hhs.gov,TRUE
@@ -4934,6 +4938,7 @@ xms.hhs.gov,TRUE
 hirevets.gov,TRUE
 staging.hirevets.gov,TRUE
 hispanicheritagemonth.gov,TRUE
+ahead.hiv.gov,TRUE
 bot.hiv.gov,TRUE
 bot-v2.hiv.gov,TRUE
 clinicalinfo.hiv.gov,TRUE
@@ -4948,7 +4953,6 @@ adamsmith.house.gov,TRUE
 aderholt.house.gov,TRUE
 adriansmith.house.gov,TRUE
 agriculture.house.gov,TRUE
-agriculturetradecaucus-adriansmith.house.gov,TRUE
 aguilar.house.gov,TRUE
 algreen.house.gov,TRUE
 allen.house.gov,TRUE
@@ -4956,7 +4960,6 @@ amodei.house.gov,TRUE
 amo.house.gov,TRUE
 anti-terrorismcaucus-lynch.house.gov,TRUE
 appropriations.house.gov,TRUE
-armedservices.house.gov,TRUE
 arrington.house.gov,TRUE
 assistantdemocraticleader.house.gov,TRUE
 austinscott.house.gov,TRUE
@@ -4970,6 +4973,7 @@ barr.house.gov,TRUE
 barrymoore.house.gov,TRUE
 baumgartner.house.gov,TRUE
 bean.house.gov,TRUE
+beatty.house.gov,TRUE
 bell.house.gov,TRUE
 bentz.house.gov,TRUE
 bera.house.gov,TRUE
@@ -4993,7 +4997,6 @@ buddycarter.house.gov,TRUE
 budget.house.gov,TRUE
 burchett.house.gov,TRUE
 calvert.house.gov,TRUE
-cao.house.gov,TRUE
 capac.house.gov,TRUE
 carbajal.house.gov,TRUE
 carey.house.gov,TRUE
@@ -5011,6 +5014,7 @@ chc.house.gov,TRUE
 clerk.house.gov,TRUE
 childhoodcancer-mccaul.house.gov,TRUE
 chrissmith.house.gov,TRUE
+chu.house.gov,TRUE
 chuygarcia.house.gov,TRUE
 cisneros.house.gov,TRUE
 clarke.house.gov,TRUE
@@ -5022,17 +5026,14 @@ cline.house.gov,TRUE
 cloud.house.gov,TRUE
 clyburn.house.gov,TRUE
 clyde.house.gov,TRUE
-cohen.house.gov,TRUE
 collins.house.gov,TRUE
 comer.house.gov,TRUE
 commdocs.house.gov,TRUE
 conduct.house.gov,TRUE
-congressionalblockchaincaucus-schweikert.house.gov,TRUE
 congressionalserviceorganizationcaucus-thompson.house.gov,TRUE
 conservativeopportunitysociety-norman.house.gov,TRUE
 correa.house.gov,TRUE
 courtney.house.gov,TRUE
-craiggoldman.house.gov,TRUE
 craig.house.gov,TRUE
 crane.house.gov,TRUE
 crawford.house.gov,TRUE
@@ -5044,12 +5045,14 @@ cuellar.house.gov,TRUE
 davids.house.gov,TRUE
 davidson.house.gov,TRUE
 davisforms.house.gov,TRUE
+davis.house.gov,TRUE
 dean.house.gov,TRUE
 debbiedingell.house.gov,TRUE
 degette.house.gov,TRUE
 delacruz.house.gov,TRUE
 delauro.house.gov,TRUE
 delbene.house.gov,TRUE
+deluzio.house.gov,TRUE
 democraticcloakroom.house.gov,TRUE
 democraticwhip.house.gov,TRUE
 democrats-agriculture.house.gov,TRUE
@@ -5068,7 +5071,6 @@ democrats-judiciary.house.gov,TRUE
 democrats-naturalresources.house.gov,TRUE
 democrats-rules.house.gov,TRUE
 democrats-science.house.gov,TRUE
-democrats-selectcommitteeontheccp.house.gov,TRUE
 democrats-smallbusiness.house.gov,TRUE
 democrats-transportation.house.gov,TRUE
 democrats-veterans.house.gov,TRUE
@@ -5088,22 +5090,22 @@ dondavis.house.gov,TRUE
 downing.house.gov,TRUE
 dpcc.house.gov,TRUE
 dunn.house.gov,TRUE
+dustyjohnson.house.gov,TRUE
 edworkforce.house.gov,TRUE
 elfreth.house.gov,TRUE
 ellzey.house.gov,TRUE
 emmer.house.gov,TRUE
-energycommerce.house.gov,TRUE
 escobar.house.gov,TRUE
 espaillat.house.gov,TRUE
 estes.house.gov,TRUE
 ethics.house.gov,TRUE
 evans.house.gov,TRUE
-ezell.house.gov,TRUE
 fallon.house.gov,TRUE
 fd.house.gov,TRUE
 fedorchakforms.house.gov,TRUE
 feenstra.house.gov,TRUE
 ffacaucus-mann.house.gov,TRUE
+financialservices.house.gov,TRUE
 finstad.house.gov,TRUE
 fischbach.house.gov,TRUE
 fitzgerald.house.gov,TRUE
@@ -5123,7 +5125,7 @@ frost.house.gov,TRUE
 fulcher.house.gov,TRUE
 garamendi.house.gov,TRUE
 garbarino.house.gov,TRUE
-gluesenkampperez.house.gov,TRUE
+gillen.house.gov,TRUE
 golden.house.gov,TRUE
 goldman.house.gov,TRUE
 gomez.house.gov,TRUE
@@ -5135,32 +5137,30 @@ gottheimer.house.gov,TRUE
 graves.house.gov,TRUE
 gregmurphyforms.house.gov,TRUE
 murphy.house.gov,TRUE
-grijalva.house.gov,TRUE
 grothman.house.gov,TRUE
 guest.house.gov,TRUE
 guthrie.house.gov,TRUE
 gwenmoore.house.gov,TRUE
-hageman.house.gov,TRUE
 halrogers.house.gov,TRUE
 hankjohnson.house.gov,TRUE
 harder.house.gov,TRUE
 harris.house.gov,TRUE
-hern.house.gov,TRUE
 hill.house.gov,TRUE
+himes.house.gov,TRUE
 hinson.house.gov,TRUE
 hispanicconference-gonzales.house.gov,TRUE
 history.house.gov,TRUE
-horsford.house.gov,TRUE
 houlahan.house.gov,TRUE
 reproductivefreedom.house.gov,TRUE
 hoyer.house.gov,TRUE
 hoyle.house.gov,TRUE
 huffman.house.gov,TRUE
 huizenga.house.gov,TRUE
+humanrightscommission.house.gov,TRUE
 hunt.house.gov,TRUE
-hurd.house.gov,TRUE
 intelligence.house.gov,TRUE
 iqconnect.house.gov,TRUE
+issa.house.gov,TRUE
 jack.house.gov,TRUE
 jackson.house.gov,TRUE
 jasonsmith.house.gov,TRUE
@@ -5176,9 +5176,10 @@ juliabrownley.house.gov,TRUE
 kaptur.house.gov,TRUE
 katherineclark.house.gov,TRUE
 kelly.house.gov,TRUE
+kennedy.house.gov,TRUE
+khanna.house.gov,TRUE
 kiggans.house.gov,TRUE
 king-hinds.house.gov,TRUE
-krishnamoorthi.house.gov,TRUE
 lahood.house.gov,TRUE
 langworthy.house.gov,TRUE
 larsen.house.gov,TRUE
@@ -5186,7 +5187,6 @@ larson.house.gov,TRUE
 latta.house.gov,TRUE
 laurelleeforms.house.gov,TRUE
 laurellee.house.gov,TRUE
-lawler.house.gov,TRUE
 legcounsel.house.gov,TRUE
 letlow.house.gov,TRUE
 lgbt-cicilline.house.gov,TRUE
@@ -5195,6 +5195,7 @@ lieu.house.gov,TRUE
 litigationtaskforce.house.gov,TRUE
 live.house.gov,TRUE
 lobbyingdisclosure.house.gov,TRUE
+lofgren.house.gov,TRUE
 loudermilk.house.gov,TRUE
 lucas.house.gov,TRUE
 luna.house.gov,TRUE
@@ -5206,13 +5207,13 @@ maloy.house.gov,TRUE
 mann.house.gov,TRUE
 mariodiazbalart.house.gov,TRUE
 marymillerforms.house.gov,TRUE
-marymiller.house.gov,TRUE
 massie.house.gov,TRUE
 mast.house.gov,TRUE
 matsuiforms.house.gov,TRUE
 matsui.house.gov,TRUE
 maxmiller.house.gov,TRUE
 mcbath.house.gov,TRUE
+mccaul.house.gov,TRUE
 mcclain.house.gov,TRUE
 mcclellan.house.gov,TRUE
 mcclintock.house.gov,TRUE
@@ -5224,8 +5225,6 @@ meng.house.gov,TRUE
 messmer.house.gov,TRUE
 meuser.house.gov,TRUE
 mfume.house.gov,TRUE
-mikejohnson.house.gov,TRUE
-levin.house.gov,TRUE
 mikerogers.house.gov,TRUE
 mikethompsonforms.house.gov,TRUE
 mikethompson.house.gov,TRUE
@@ -5254,6 +5253,7 @@ nunn.house.gov,TRUE
 obernolte.house.gov,TRUE
 ocasiocortezforms.house.gov,TRUE
 ogc.house.gov,TRUE
+ogles.house.gov,TRUE
 opticsphotonicscaucus-morelle.house.gov,TRUE
 oversightdemocrats.house.gov,TRUE
 oversight.house.gov,TRUE
@@ -5263,9 +5263,9 @@ palloneforms.house.gov,TRUE
 pallone.house.gov,TRUE
 palmer.house.gov,TRUE
 panetta.house.gov,TRUE
-pappas.house.gov,TRUE
 patronis.house.gov,TRUE
 patryan.house.gov,TRUE
+pelosi.house.gov,TRUE
 periodical.house.gov,TRUE
 perry.house.gov,TRUE
 pfluger.house.gov,TRUE
@@ -5284,9 +5284,9 @@ radiotv.house.gov,TRUE
 raskin.house.gov,TRUE
 repcloakroom.house.gov,TRUE
 republicanpolicy.house.gov,TRUE
+armedservices.house.gov,TRUE
 republicans-budget.house.gov,TRUE
 republicans-energycommerce.house.gov,TRUE
-financialservices.house.gov,TRUE
 homeland.house.gov,TRUE
 republicans-intelligence.house.gov,TRUE
 rules.house.gov,TRUE
@@ -5332,12 +5332,12 @@ spartz.house.gov,TRUE
 speaker.gov,TRUE
 stansbury.house.gov,TRUE
 stanton.house.gov,TRUE
-stauber.house.gov,TRUE
 stefanik.house.gov,TRUE
 steil.house.gov,TRUE
 steube.house.gov,TRUE
 stevens.house.gov,TRUE
 strickland.house.gov,TRUE
+subramanyam.house.gov,TRUE
 suozzi.house.gov,TRUE
 sykes.house.gov,TRUE
 takano.house.gov,TRUE
@@ -5389,6 +5389,7 @@ wittmanforms.house.gov,TRUE
 womack.house.gov,TRUE
 workingforests-westerman.house.gov,TRUE
 youngkim.house.gov,TRUE
+zinke.house.gov,TRUE
 ziplook.house.gov,TRUE
 centers.hpc.mil,TRUE
 daac.hpc.mil,TRUE
@@ -5400,6 +5401,7 @@ mhpcc.hpc.mil,TRUE
 training.hpc.mil,TRUE
 ugm.hpc.mil,TRUE
 340bopais.hrsa.gov,TRUE
+340bpricing.hrsa.gov,TRUE
 340bregistration.hrsa.gov,TRUE
 akastage-bhw.hrsa.gov,TRUE
 akastage-bloodstemcell.hrsa.gov,TRUE
@@ -5500,7 +5502,6 @@ totalscorecardtest.hud.gov,TRUE
 tracsprod.hud.gov,TRUE
 webapps.hud.gov,TRUE
 hudhomestore.gov,TRUE
-hudoig.gov,TRUE
 archives.huduser.gov,TRUE
 huduser.gov,TRUE
 lihtc.huduser.gov,TRUE
@@ -5587,7 +5588,6 @@ mail2.ihs.gov,TRUE
 mapapp.ihs.gov,TRUE
 maps.ihs.gov,TRUE
 mds.ihs.gov,TRUE
-phr.ihs.gov,TRUE
 securedata.ihs.gov,TRUE
 starstraining.ihs.gov,TRUE
 webplus.ihs.gov,TRUE
@@ -5598,11 +5598,11 @@ imls-spr.imls.gov,TRUE
 reach.imls.gov,TRUE
 submitpls.imls.gov,TRUE
 informationliteracy.gov,TRUE
-art.inl.gov,TRUE
 asi.inl.gov,TRUE
 avt.inl.gov,TRUE
 bioenergy.inl.gov,TRUE
 bioenergylibrary.inl.gov,TRUE
+civet.inl.gov,TRUE
 csdet.inl.gov,TRUE
 cytrics.inl.gov,TRUE
 dice.inl.gov,TRUE
@@ -5619,9 +5619,12 @@ hpcdtn.inl.gov,TRUE
 icis.inl.gov,TRUE
 ies.inl.gov,TRUE
 inldigitallibrary.inl.gov,TRUE
+inl.gov,TRUE
 inlsoftware.inl.gov,TRUE
 lersearch.acc.inl.gov,TRUE
+lersearch.inl.gov,TRUE
 mapep.inl.gov,TRUE
+neams.inl.gov,TRUE
 neup.inl.gov,TRUE
 niwc.noaa.inl.gov,TRUE
 nmed.acc.inl.gov,TRUE
@@ -5630,7 +5633,6 @@ noaa.inl.gov,TRUE
 nrcoe.inl.gov,TRUE
 nsuf.inl.gov,TRUE
 nuc1.inl.gov,TRUE
-nuclearfuel.inl.gov,TRUE
 portal.inl.gov,TRUE
 public.inl.gov,TRUE
 regionalbiomassresourcehub.inl.gov,TRUE
@@ -5668,9 +5670,6 @@ gallery.aj.intelink.gov,TRUE
 gallery.intelink.gov,TRUE
 go.aj.intelink.gov,TRUE
 go.intelink.gov,TRUE
-iimservices.aj.intelink.gov,TRUE
-iimservices.intelink.gov,TRUE
-iimweb.aj.intelink.gov,TRUE
 inteldocs.aj.intelink.gov,TRUE
 inteldocs.intelink.gov,TRUE
 intellipedia.aj.intelink.gov,TRUE
@@ -5809,16 +5808,15 @@ angell.jobcorps.gov,TRUE
 arecibo.jobcorps.gov,TRUE
 atterbury.jobcorps.gov,TRUE
 bamberg.jobcorps.gov,TRUE
-barranquitas.jobcorps.gov,TRUE
 benjaminlhooks.jobcorps.gov,TRUE
 blackwell.jobcorps.gov,TRUE
 blueridge.jobcorps.gov,TRUE
+boxelder.jobcorps.gov,TRUE
 brooklyn.jobcorps.gov,TRUE
 brunswick.jobcorps.gov,TRUE
 carldperkins.jobcorps.gov,TRUE
 carville.jobcorps.gov,TRUE
 cascades.jobcorps.gov,TRUE
-cassadaga.jobcorps.gov,TRUE
 cass.jobcorps.gov,TRUE
 centennial.jobcorps.gov,TRUE
 charleston.jobcorps.gov,TRUE
@@ -5857,7 +5855,6 @@ hawaii.jobcorps.gov,TRUE
 huberthhumphrey.jobcorps.gov,TRUE
 indypendence.jobcorps.gov,TRUE
 inlandempire.jobcorps.gov,TRUE
-iroquois.jobcorps.gov,TRUE
 jacksonville.jobcorps.gov,TRUE
 jacobscreek.jobcorps.gov,TRUE
 joliet.jobcorps.gov,TRUE
@@ -5875,6 +5872,7 @@ montgomery.jobcorps.gov,TRUE
 muhlenberg.jobcorps.gov,TRUE
 newhampshire.jobcorps.gov,TRUE
 newhaven.jobcorps.gov,TRUE
+neworleans.jobcorps.gov,TRUE
 northlands.jobcorps.gov,TRUE
 northtexas.jobcorps.gov,TRUE
 oconaluftee.jobcorps.gov,TRUE
@@ -5887,14 +5885,15 @@ philadelphia.jobcorps.gov,TRUE
 phoenix.jobcorps.gov,TRUE
 pineknot.jobcorps.gov,TRUE
 pinellascounty.jobcorps.gov,TRUE
-pineridge.jobcorps.gov,TRUE
 pivot.jobcorps.gov,TRUE
 potomac.jobcorps.gov,TRUE
 quentinnburdick.jobcorps.gov,TRUE
 ramey.jobcorps.gov,TRUE
 redrock.jobcorps.gov,TRUE
 roswell.jobcorps.gov,TRUE
+sacramento.jobcorps.gov,TRUE
 sandiego.jobcorps.gov,TRUE
+sanjose.jobcorps.gov,TRUE
 schenck.jobcorps.gov,TRUE
 shreveport.jobcorps.gov,TRUE
 shriver.jobcorps.gov,TRUE
@@ -5904,6 +5903,7 @@ springdale.jobcorps.gov,TRUE
 stlouis.jobcorps.gov,TRUE
 tonguepoint.jobcorps.gov,TRUE
 trappercreek.jobcorps.gov,TRUE
+treasureisland.jobcorps.gov,TRUE
 tulsa.jobcorps.gov,TRUE
 turner.jobcorps.gov,TRUE
 weberbasin.jobcorps.gov,TRUE
@@ -5917,6 +5917,7 @@ joinamericorps.gov,TRUE
 cac.jten.mil,TRUE
 jtp-sso.jten.mil,TRUE
 jtp-qa.jten.mil,TRUE
+gitlab.jten.mil,TRUE
 jdl-otds.jten.mil,TRUE
 jkodirect.jten.mil,TRUE
 jkodirectqa.jten.mil,TRUE
@@ -5933,7 +5934,6 @@ lpds2.jten.mil,TRUE
 lpds-stage.jten.mil,TRUE
 medcop.jten.mil,TRUE
 nemesis.jten.mil,TRUE
-secure-qa.jten.mil,TRUE
 stage-jnxt.jten.mil,TRUE
 view.jten.mil,TRUE
 juntos.gov,TRUE
@@ -5974,9 +5974,9 @@ lacoast.gov,TRUE
 landfire.gov,TRUE
 weblogin.lanl.gov,TRUE
 agisportal.lanl.gov,TRUE
+lanl.gov,TRUE
 aphysics2.lanl.gov,TRUE
 aphysics.prod.cc.lanl.gov,TRUE
-lanl.gov,TRUE
 cardsync-green-f5.lanl.gov,TRUE
 cardsync.lanl.gov,TRUE
 cdn.lanl.gov,TRUE
@@ -5995,7 +5995,6 @@ eprrdata.lanl.gov,TRUE
 eprr.lanl.gov,TRUE
 esp-ebz-ext-wc-f5.lanl.gov,TRUE
 extrain.lanl.gov,TRUE
-hfv.lanl.gov,TRUE
 hpc-oauth-f5.lanl.gov,TRUE
 iis.lanl.gov,TRUE
 jobs.lanl.gov,TRUE
@@ -6069,6 +6068,7 @@ behavior.lbl.gov,TRUE
 benefits.lbl.gov,TRUE
 berkeleylab-erg.lbl.gov,TRUE
 berkeleylabexperts.lbl.gov,TRUE
+berkeleylabnext90.lbl.gov,TRUE
 berkelium.scs.lbl.gov,TRUE
 bicoid.lbl.gov,TRUE
 bilbomd.bl1231.als.lbl.gov,TRUE
@@ -6137,6 +6137,7 @@ creative.lbl.gov,TRUE
 emp.lbl.gov,TRUE
 cxro.lbl.gov,TRUE
 cyclotron.lbl.gov,TRUE
+cyclotronroad.lbl.gov,TRUE
 da4ops.lbl.gov,TRUE
 datacenters.lbl.gov,TRUE
 data.desi.lbl.gov,TRUE
@@ -6180,7 +6181,6 @@ eta-intranet.lbl.gov,TRUE
 eta-publications.lbl.gov,TRUE
 eta-safety.lbl.gov,TRUE
 evanmills.lbl.gov,TRUE
-ev-charging.lbl.gov,TRUE
 exagraph.lbl.gov,TRUE
 exascale.lbl.gov,TRUE
 exportcontrol.lbl.gov,TRUE
@@ -6326,7 +6326,6 @@ p3hpc2018.lbl.gov,TRUE
 panisse.lbl.gov,TRUE
 passion.lbl.gov,TRUE
 pathways.lbl.gov,TRUE
-pcap.lbl.gov,TRUE
 pdg.lbl.gov,TRUE
 pdglive.lbl.gov,TRUE
 pdgusers.lbl.gov,TRUE
@@ -6458,7 +6457,6 @@ prod.lep.gov,TRUE
 stg.lep.gov,TRUE
 ready.gov,TRUE
 access.llnl.gov,TRUE
-adfs.llnl.gov,TRUE
 metagrid.esgf-west.org,TRUE
 pcmdi.llnl.gov,TRUE
 eidp.llnl.gov,TRUE
@@ -6668,12 +6666,10 @@ reader-registration.loc.gov,TRUE
 research-appointments.loc.gov,TRUE
 search.catalog.loc.gov,TRUE
 updates.loc.gov,TRUE
-webarchive-beta.loc.gov,TRUE
 developers.login.gov,TRUE
 idp.dm.login.gov,TRUE
 idp.staging.login.gov,TRUE
 login.gov,TRUE
-status.login.gov,TRUE
 civilcourtdata.lsc.gov,TRUE
 justicegap.lsc.gov,TRUE
 lsc.gov,TRUE
@@ -6732,15 +6728,16 @@ status.max.gov,TRUE
 ustda.max.gov,TRUE
 ustda.stage.max.gov,TRUE
 archive.mbda.gov,TRUE
+mbda.gov,TRUE
 medweek.mbda.gov,TRUE
 assets.mcc.gov,TRUE
 data.mcc.gov,TRUE
+mcc.icpsr.umich.edu,TRUE
 mcc.gov,TRUE
 vpn.mcc.gov,TRUE
 mcctest.gov,TRUE
 mda.mil,TRUE
 registered.mda.mil,TRUE
-data.medicaid.gov,TRUE
 edit.data.medicaid.gov,TRUE
 edit.medicaid.gov,TRUE
 edit.sdis.medicaid.gov,TRUE
@@ -6821,6 +6818,7 @@ moms.gov,TRUE
 moneyfactory.com,TRUE
 mrlc.gov,TRUE
 msha.gov,TRUE
+digitallibrary.msha.gov,TRUE
 egov.msha.gov,TRUE
 microstrategy.msha.gov,TRUE
 e-appeal.mspb.gov,TRUE
@@ -6950,7 +6948,7 @@ beta.science.nasa.gov,TRUE
 bocachica.arc.nasa.gov,TRUE
 nasagov.account.box.com,TRUE
 idfs.earthdatacloud.nasa.gov,TRUE
-idfs.sit.earthdatacloud.nasa.gov,TRUE
+sit.urs.earthdata.nasa.gov,TRUE
 worldwind.arc.nasa.gov,TRUE
 c3rs.arc.nasa.gov,TRUE
 calval.jpl.nasa.gov,TRUE
@@ -7206,9 +7204,8 @@ gs614-avdc1-pz.gsfc.nasa.gov,TRUE
 gs615-icesat-pz.gsfc.nasa.gov,TRUE
 gs618-glam1.gsfc.nasa.gov,TRUE
 gs66-vdclambda.ndc.nasa.gov,TRUE
-virtualsolar.org,TRUE
-stereo-ssc.nascom.nasa.gov,TRUE
 gs671-suske.ndc.nasa.gov,TRUE
+virtualsolar.org,TRUE
 gs674-ccmcftp.ccmc.gsfc.nasa.gov,TRUE
 gsfcvpn.nasa.gov,TRUE
 gsgoesbomgar.ndc.nasa.gov,TRUE
@@ -7230,7 +7227,6 @@ heasarcdev.gsfc.nasa.gov,TRUE
 helio.data.nasa.gov,TRUE
 heliophysicsdata.gsfc.nasa.gov,TRUE
 hera.gsfc.nasa.gov,TRUE
-hesperia.gsfc.nasa.gov,TRUE
 hesto.smce.nasa.gov,TRUE
 hic.msfc.nasa.gov,TRUE
 hic.nsstc.nasa.gov,TRUE
@@ -7266,6 +7262,7 @@ icesat-2.gsfc.nasa.gov,TRUE
 icesat-2-scf.gsfc.nasa.gov,TRUE
 icesat.gsfc.nasa.gov,TRUE
 ideas-digitaltwin.jpl.nasa.gov,TRUE
+idfs.sit.earthdatacloud.nasa.gov,TRUE
 idfs.uat.earthdatacloud.nasa.gov,TRUE
 idn.sit.earthdata.nasa.gov,TRUE
 ilrs.cddis.eosdis.nasa.gov,TRUE
@@ -7277,6 +7274,7 @@ images-assets.nasa.gov,TRUE
 imagine.gsfc.nasa.gov,TRUE
 informal.jpl.nasa.gov,TRUE
 mars.nasa.gov,TRUE
+internal.nccs.nasa.gov,TRUE
 invention.nasa.gov,TRUE
 invitation.nasa.gov,TRUE
 invitation.support.nasa.gov,TRUE
@@ -7349,7 +7347,6 @@ measures.gesdisc.eosdis.nasa.gov,TRUE
 measures.gsfc.nasa.gov,TRUE
 med-eng.jpl.nasa.gov,TRUE
 nescacademy.nasa.gov,TRUE
-media.ksc.nasa.gov,TRUE
 medicalengineering.jpl.nasa.gov,TRUE
 mepag.jpl.nasa.gov,TRUE
 sdo.gsfc.nasa.gov,TRUE
@@ -7365,10 +7362,10 @@ ml.jpl.nasa.gov,TRUE
 mls.jpl.nasa.gov,TRUE
 mm.jpl.nasa.gov,TRUE
 mms.gsfc.nasa.gov,TRUE
-mm.smce.nasa.gov,TRUE
 mmsvis.gsfc.nasa.gov,TRUE
 mmt.earthdata.nasa.gov,TRUE
 mmt.sit.earthdata.nasa.gov,TRUE
+mmt.uat.earthdata.nasa.gov,TRUE
 mobile.neacc.nasa.gov,TRUE
 mobile.test.nasa.gov,TRUE
 modaps.modaps.eosdis.nasa.gov,TRUE
@@ -7388,7 +7385,7 @@ msqs.gsfc.nasa.gov,TRUE
 mts2.nasa.gov,TRUE
 mttc.jpl.nasa.gov,TRUE
 mwsci.jpl.nasa.gov,TRUE
-mynasadata.larc.nasa.gov,TRUE
+my.nasa.gov,TRUE
 mysteries.jpl.nasa.gov,TRUE
 nacarbon.org,TRUE
 nacp-files.nacarbon.org,TRUE
@@ -7446,6 +7443,7 @@ orbitaldebris.jsc.nasa.gov,TRUE
 ozoneaq.gsfc.nasa.gov,TRUE
 ozonewatch.gsfc.nasa.gov,TRUE
 pace.gsfc.nasa.gov,TRUE
+pandora.gsfc.nasa.gov,TRUE
 parker.gsfc.nasa.gov,TRUE
 partnership.gsfc.nasa.gov,TRUE
 parts.jpl.nasa.gov,TRUE
@@ -7528,7 +7526,6 @@ searchpub.nssc.nasa.gov,TRUE
 search.sit.earthdata.nasa.gov,TRUE
 searchuatapi-2287602643.auto.earthdatacloud.nasa.gov,TRUE
 search.uat.earthdata.nasa.gov,TRUE
-searchvertex-400990605.auto.earthdatacloud.nasa.gov,TRUE
 sec353ext.jpl.nasa.gov,TRUE
 securefoia.nasa.gov,TRUE
 sedupdate.gsfc.nasa.gov,TRUE
@@ -7541,7 +7538,6 @@ seec.gsfc.nasa.gov,TRUE
 senegal.arc.nasa.gov,TRUE
 sw-eng.larc.nasa.gov,TRUE
 sso2.jpl.nasa.gov,TRUE
-sewp-avi-lb-pz.sewp.nasa.gov,TRUE
 sewp.nasa.gov,TRUE
 sfa.ird.appdat.jsc.nasa.gov,TRUE
 sfa.ird.nmc.luna.nasa.gov,TRUE
@@ -7551,7 +7547,6 @@ shemesh.larc.nasa.gov,TRUE
 sideshow.jpl.nasa.gov,TRUE
 simplex.giss.nasa.gov,TRUE
 sisl.jsc.nasa.gov,TRUE
-sit.urs.earthdata.nasa.gov,TRUE
 skyview.gsfc.nasa.gov,TRUE
 skywatchers.larc.nasa.gov,TRUE
 slsvvpub1.hosc.msfc.nasa.gov,TRUE
@@ -7560,7 +7555,6 @@ slsvvpub1owa.hosc.msfc.nasa.gov,TRUE
 slsvvpub1sk.hosc.msfc.nasa.gov,TRUE
 slsvvpub1sp.hosc.msfc.nasa.gov,TRUE
 slsvvpub2.hosc.msfc.nasa.gov,TRUE
-smallsat.wff.nasa.gov,TRUE
 smap.jpl.nasa.gov,TRUE
 smap.nasa.gov,TRUE
 smap.test.nasa.gov,TRUE
@@ -7569,7 +7563,7 @@ snppl0.gesdisc.eosdis.nasa.gov,TRUE
 snpp-omps.gesdisc.eosdis.nasa.gov,TRUE
 snpp-sounder.gesdisc.eosdis.nasa.gov,TRUE
 so2.gsfc.nasa.gov,TRUE
-sohodb.nascom.nasa.gov,TRUE
+sohoftp.nascom.nasa.gov,TRUE
 soho.nascom.nasa.gov,TRUE
 solar-b.msfc.nasa.gov,TRUE
 solarb.msfc.nasa.gov,TRUE
@@ -7579,7 +7573,6 @@ solc.gsfc.nasa.gov,TRUE
 worldview.earthdata.nasa.gov,TRUE
 sounder.gesdisc.eosdis.nasa.gov,TRUE
 space.jpl.nasa.gov,TRUE
-spaceplace.nasa.gov,TRUE
 spaceradiation.larc.nasa.gov,TRUE
 spec.jpl.nasa.gov,TRUE
 speclib.jpl.nasa.gov,TRUE
@@ -7605,7 +7598,9 @@ static-site.staging.sti.appdat.jsc.nasa.gov,TRUE
 status.earthdata.nasa.gov,TRUE
 status.uat.earthdata.nasa.gov,TRUE
 stemgateway.nasa.gov,TRUE
+stereo-ssc.nascom.nasa.gov,TRUE
 sti.nasa.gov,TRUE
+storm.pps.eosdis.nasa.gov,TRUE
 stp.gsfc.nasa.gov,TRUE
 strs.grc.nasa.gov,TRUE
 subset.larc.nasa.gov,TRUE
@@ -7639,7 +7634,6 @@ tpsx.arc.nasa.gov,TRUE
 trajbrowser.arc.nasa.gov,TRUE
 transitionmodeling.larc.nasa.gov,TRUE
 trek.msfc.nasa.gov,TRUE
-trek.nasa.gov,TRUE
 trmm-fc.gsfc.nasa.gov,TRUE
 tropicalcyclone.jpl.nasa.gov,TRUE
 tropomi.gesdisc.eosdis.nasa.gov,TRUE
@@ -7655,7 +7649,6 @@ uat-c.gibs.earthdata.nasa.gov,TRUE
 uat.earthdata.nasa.gov,TRUE
 uat.gibs.earthdata.nasa.gov,TRUE
 uat.gitc.earthdata.nasa.gov,TRUE
-uat.urs.earthdata.nasa.gov,TRUE
 uavdb.jpl.nasa.gov,TRUE
 uq.jpl.nasa.gov,TRUE
 uqtools.larc.nasa.gov,TRUE
@@ -7664,6 +7657,7 @@ userdocuments.support.nasa.gov,TRUE
 vefi.gsfc.nasa.gov,TRUE
 vesl.jpl.nasa.gov,TRUE
 viirsland.gsfc.nasa.gov,TRUE
+visualization.genelab.nasa.gov,TRUE
 visualization.osdr.nasa.gov,TRUE
 vizss.czdt.smce.nasa.gov,TRUE
 vjsc.russia.nasa.gov,TRUE
@@ -7725,10 +7719,12 @@ applocker.navy.mil,TRUE
 ars.navatfp.dc3n.navy.mil,TRUE
 atlantic.navfac.navy.mil,TRUE
 bavr.cnic.navy.mil,TRUE
+blueangels.navy.mil,TRUE
 bracbims.bracpmo.navy.mil,TRUE
 catch.ncis.navy.mil,TRUE
 cdms.navsea.navy.mil,TRUE
 certauth.adfs.ncis.navy.mil,TRUE
+circuits.navfac.navy.mil,TRUE
 clclaims.jag.navy.mil,TRUE
 shield.ncis.navy.mil,TRUE
 cnatra.navy.mil,TRUE
@@ -7968,12 +7964,10 @@ intranet.nicic.gov,TRUE
 kb.nicic.gov,TRUE
 learn.nicic.gov,TRUE
 learnstage.nicic.gov,TRUE
-nan.nicic.gov,TRUE
 nicic.gov,TRUE
 owa.nicic.gov,TRUE
 search.nicic.gov,TRUE
 t4c.nicic.gov,TRUE
-ta.nicic.gov,TRUE
 tts.nicic.gov,TRUE
 wf.nicic.gov,TRUE
 nicsezcheckfbi.gov,TRUE
@@ -8100,6 +8094,7 @@ cebs.nci.nih.gov,TRUE
 cebs.niehs.nih.gov,TRUE
 cedcd.nci.nih.gov,TRUE
 cgap.nci.nih.gov,TRUE
+chiqa.nlm.nih.gov,TRUE
 chiqa-wip.lhcaws-prod-pub.nlm.nih.gov,TRUE
 chqa.nlm.nih.gov,TRUE
 chromatic.nci.nih.gov,TRUE
@@ -8109,6 +8104,7 @@ circulatingnow.nlm.nih.gov,TRUE
 cistar.ninds.nih.gov,TRUE
 tech.nih.gov,TRUE
 civilworkplace.nih.gov,TRUE
+classification.awsprod.nlm.nih.gov,TRUE
 classification.nlm.nih.gov,TRUE
 classification-us-east-1.awsprod.nlm.nih.gov,TRUE
 climateandhealth.nih.gov,TRUE
@@ -8235,7 +8231,6 @@ e-protocol.od.nih.gov,TRUE
 erds.niaid.nih.gov,TRUE
 erds-training-qa.niaid.nih.gov,TRUE
 eresources.nlm.nih.gov,TRUE
-eresources.wip.nlm.nih.gov,TRUE
 erss-reviewer.nih.gov,TRUE
 esass.nih.gov,TRUE
 esbl.nhlbi.nih.gov,TRUE
@@ -8292,11 +8287,9 @@ grdr-demo.cit.nih.gov,TRUE
 grdr-guid.ncats.nih.gov,TRUE
 green-uts-us-east-1.awsint.nlm.nih.gov,TRUE
 green-uts-us-east-1.awsprod.nlm.nih.gov,TRUE
-green-uts-us-east-1.awsqa.nlm.nih.gov,TRUE
 gsrs.ncats.nih.gov,TRUE
 gulfstudy.nih.gov,TRUE
 handls.nih.gov,TRUE
-hcmi-searchable-catalog.nci.nih.gov,TRUE
 hdpulse.nimhd.nih.gov,TRUE
 healthabc.nia.nih.gov,TRUE
 health.nih.gov,TRUE
@@ -8394,7 +8387,6 @@ medlineplus.awsprod.nlm.nih.gov,TRUE
 medlineplus.awsqa.nlm.nih.gov,TRUE
 meshb-prev.nlm.nih.gov,TRUE
 meshb.wip.nlm.nih.gov,TRUE
-meshondemand.nlm.nih.gov,TRUE
 metabolomics-sig.nih.gov,TRUE
 profiles.nlm.nih.gov,TRUE
 mindyourrisks.nih.gov,TRUE
@@ -8435,7 +8427,6 @@ news2use.ors.nih.gov,TRUE
 newsinhealth.nih.gov,TRUE
 support.nlm.nih.gov,TRUE
 nextgen.cio.egos.nih.gov,TRUE
-fundedresearch.cancer.gov,TRUE
 nhlbi-casper.nhlbi.nih.gov,TRUE
 nia-demo.cit.nih.gov,TRUE
 niairplgsun.irp.nia.nih.gov,TRUE
@@ -8830,7 +8821,6 @@ randr19.nist.gov,TRUE
 randr.nist.gov,TRUE
 rdaf.nist.gov,TRUE
 rdp.nist.gov,TRUE
-reductus.nist.gov,TRUE
 rpki-monitor.nist.gov,TRUE
 rtmms.nist.gov,TRUE
 sat.nist.gov,TRUE
@@ -8839,6 +8829,7 @@ services.nvd.nist.gov,TRUE
 shop.nist.gov,TRUE
 sibr.nist.gov,TRUE
 sim.nist.gov,TRUE
+sitexpress.nist.gov,TRUE
 srdata.nist.gov,TRUE
 sre.nist.gov,TRUE
 ssis.nist.gov,TRUE
@@ -8865,12 +8856,12 @@ ws680.nist.gov,TRUE
 wtt-lite.nist.gov,TRUE
 wtt-pro.nist.gov,TRUE
 www-nlpir.nist.gov,TRUE
-zeno.nist.gov,TRUE
 cybersecurity.nitrd.gov,TRUE
 itdashboard.nitrd.gov,TRUE
 nitrd.gov,TRUE
 d10.qa.nixonlibrary.gov,TRUE
 nlrb.gov,TRUE
+citenet.nlrb.gov,TRUE
 aeroportal.nlr.gov,TRUE
 aim.nlr.gov,TRUE
 altrios.nlr.gov,TRUE
@@ -8887,7 +8878,6 @@ dercf.nlr.gov,TRUE
 developer.nlr.gov,TRUE
 nlr.gov,TRUE
 fleetredi.nlr.gov,TRUE
-forums.nlr.gov,TRUE
 hpxml.nlr.gov,TRUE
 htem.nlr.gov,TRUE
 hvacresourcemap.nlr.gov,TRUE
@@ -8909,7 +8899,6 @@ solarpaces.nlr.gov,TRUE
 step1.nlr.gov,TRUE
 sws.nlr.gov,TRUE
 thesource.nlr.gov,TRUE
-tpl.nlr.gov,TRUE
 widgets.nlr.gov,TRUE
 wrdb.nlr.gov,TRUE
 aws.nmb.gov,TRUE
@@ -8948,7 +8937,6 @@ app.coastalscience.noaa.gov,TRUE
 apps.arl.noaa.gov,TRUE
 apps.dat.noaa.gov,TRUE
 apps-garfo.fisheries.noaa.gov,TRUE
-apps.glerl.noaa.gov,TRUE
 apps.gsl.noaa.gov,TRUE
 apps-nefsc.fisheries.noaa.gov,TRUE
 apps.nmfs.noaa.gov,TRUE
@@ -8997,7 +8985,6 @@ chs.coast.noaa.gov,TRUE
 ci.noaa.gov,TRUE
 clearinghouse.marinedebris.noaa.gov,TRUE
 climategovtest.woc.noaa.gov,TRUE
-cls.nlsc.noaa.gov,TRUE
 cmist.noaa.gov,TRUE
 cmr.data-uat.nesdis.noaa.gov,TRUE
 sso.orr.noaa.gov,TRUE
@@ -9008,10 +8995,10 @@ coastalscience.noaa.gov,TRUE
 coast.noaa.gov,TRUE
 coastwatch.glerl.noaa.gov,TRUE
 coastwatch.noaa.gov,TRUE
+coastwatch.pfeg.noaa.gov,TRUE
 coastwatch.star.nesdis.noaa.gov,TRUE
 codes.nws.noaa.gov,TRUE
 comet.nefsc.noaa.gov,TRUE
-connect.fisheries.noaa.gov,TRUE
 content.buoybay.noaa.gov,TRUE
 snapp-portal.bldc.nwave.noaa.gov,TRUE
 coralreef.noaa.gov,TRUE
@@ -9048,6 +9035,7 @@ dev-east-www-wpc.woc.noaa.gov,TRUE
 devgis.charttools.noaa.gov,TRUE
 dev-www-goesr.woc.noaa.gov,TRUE
 vlab.noaa.gov,TRUE
+discover.library.noaa.gov,TRUE
 diver.orr.noaa.gov,TRUE
 dmspsupport.nesdis.noaa.gov,TRUE
 docs.rdhpcs.noaa.gov,TRUE
@@ -9151,6 +9139,7 @@ iris.ncep.noaa.gov,TRUE
 irisqa.ncep.noaa.gov,TRUE
 itsm.rdhpcs.noaa.gov,TRUE
 sso-dev.noaa.gov,TRUE
+joinnoaacorps.omao.noaa.gov,TRUE
 lamp.mdl.nws.noaa.gov,TRUE
 libguides.library.noaa.gov,TRUE
 library.noaa.gov,TRUE
@@ -9159,7 +9148,6 @@ list.woc.noaa.gov,TRUE
 live-www-goesr.woc.noaa.gov,TRUE
 login.diver.orr.noaa.gov,TRUE
 logstash.psl.noaa.gov,TRUE
-macc.omao.noaa.gov,TRUE
 madis-data.ncep.noaa.gov,TRUE
 madis.ncep.noaa.gov,TRUE
 madisqa-data.ncep.noaa.gov,TRUE
@@ -9201,7 +9189,6 @@ nohrsc.noaa.gov,TRUE
 nomads.gfdl.noaa.gov,TRUE
 nomads.ncep.noaa.gov,TRUE
 nosc-prod.woc.noaa.gov,TRUE
-nowcoast.noaa.gov,TRUE
 nsde.ngs.noaa.gov,TRUE
 nsd.rdc.noaa.gov,TRUE
 nssl.noaa.gov,TRUE
@@ -9255,6 +9242,7 @@ partnerservices-development.nws.noaa.gov,TRUE
 partnerservices-staging.nws.noaa.gov,TRUE
 passiveacoustics.fisheries.noaa.gov,TRUE
 passwords.gfdl.noaa.gov,TRUE
+pfeg.noaa.gov,TRUE
 phi.nssl.noaa.gov,TRUE
 pidvms.irc.noaa.gov,TRUE
 pier.seagrant.noaa.gov,TRUE
@@ -9300,6 +9288,7 @@ remote-west.nmfs.noaa.gov,TRUE
 repository.library.noaa.gov,TRUE
 responselink.orr.noaa.gov,TRUE
 response.restoration.noaa.gov,TRUE
+habitat.noaa.gov,TRUE
 restoreactscienceprogram.noaa.gov,TRUE
 roc.noaa.gov,TRUE
 sab.noaa.gov,TRUE
@@ -9573,7 +9562,6 @@ redlake.nsopw.gov,TRUE
 rosebud.nsopw.gov,TRUE
 rsic.nsopw.gov,TRUE
 sacandfoxnation.nsopw.gov,TRUE
-sanipueblo.nsopw.gov,TRUE
 santaana.nsopw.gov,TRUE
 santee.nsopw.gov,TRUE
 santodomingo.nsopw.gov,TRUE
@@ -9617,6 +9605,7 @@ ypit.nsopw.gov,TRUE
 zuni.nsopw.gov,TRUE
 cscrip.ntia.gov,TRUE
 grants.ntia.gov,TRUE
+redbook.ntia.gov,TRUE
 www2.ntia.gov,TRUE
 dmfcert.ntis.gov,TRUE
 dmf.ntis.gov,TRUE
@@ -9760,7 +9749,6 @@ qeopf2.opm.gov,TRUE
 tst-mei.opm.gov,TRUE
 remote.opm.gov,TRUE
 retireefehb.opm.gov,TRUE
-retire.opm.gov,TRUE
 rsreporting.opm.gov,TRUE
 rsreportinguat.opm.gov,TRUE
 securemail.opm.gov,TRUE
@@ -9779,9 +9767,9 @@ staging-www.cda.opm.gov,TRUE
 support-ehri.opm.gov,TRUE
 support-usastaffing.opm.gov,TRUE
 talent.opm.gov,TRUE
-trn-opf.opm.gov,TRUE
 test.opm.gov,TRUE
 timesheets.opm.gov,TRUE
+trn-opf.opm.gov,TRUE
 usahire.opm.gov,TRUE
 usajobshelp.opm.gov,TRUE
 usasurvey.opm.gov,TRUE
@@ -9798,6 +9786,7 @@ stagorise.orau.gov,TRUE
 akaprod-www.organdonor.gov,TRUE
 akastage-www.organdonor.gov,TRUE
 organdonor.gov,TRUE
+acf.ornl.gov,TRUE
 adac.ornl.gov,TRUE
 addie.ornl.gov,TRUE
 aires.ornl.gov,TRUE
@@ -9830,7 +9819,6 @@ compsysbio.ornl.gov,TRUE
 conferencerooms.ornl.gov,TRUE
 confluence.ccs.ornl.gov,TRUE
 console-openshift-console.apps.granite.ccs.ornl.gov,TRUE
-console-openshift-console.apps.marble.ccs.ornl.gov,TRUE
 console-openshift-console.apps.onyx.ccs.ornl.gov,TRUE
 contracts.ornl.gov,TRUE
 tedb.ornl.gov,TRUE
@@ -9845,6 +9833,7 @@ dnn-consortium.ornl.gov,TRUE
 docs.cades.ornl.gov,TRUE
 docs.excl.ornl.gov,TRUE
 docs.olcf.ornl.gov,TRUE
+doe-humangenomeproject.ornl.gov,TRUE
 doi.ccs.ornl.gov,TRUE
 e3sm.ornl.gov,TRUE
 eii.ornl.gov,TRUE
@@ -9853,6 +9842,7 @@ emt-initiative.ornl.gov,TRUE
 energybootcamp.ornl.gov,TRUE
 energyefficiency.ornl.gov,TRUE
 energy.ornl.gov,TRUE
+epa-bdcc.ornl.gov,TRUE
 epa-bprg.ornl.gov,TRUE
 epa-cpm.ornl.gov,TRUE
 epa-heast.ornl.gov,TRUE
@@ -9861,7 +9851,6 @@ epa-visl.ornl.gov,TRUE
 equinox.ornl.gov,TRUE
 esgf-node.ornl.gov,TRUE
 events.ornl.gov,TRUE
-excl.ornl.gov,TRUE
 extiamweb.ornl.gov,TRUE
 face.ornl.gov,TRUE
 face-qa.ornl.gov,TRUE
@@ -9903,6 +9892,7 @@ innovationcrossroads.ornl.gov,TRUE
 innovationcrossroads-qa.ornl.gov,TRUE
 intercomparisonstudies.ornl.gov,TRUE
 intidp.ornl.gov,TRUE
+isfnt-16.ornl.gov,TRUE
 jensa.ornl.gov,TRUE
 joshmichener.ornl.gov,TRUE
 jsrunvisualizer.olcf.ornl.gov,TRUE
@@ -9919,6 +9909,7 @@ leafweb.org,TRUE
 library.ornl.gov,TRUE
 mapspace.ornl.gov,TRUE
 mapspace-vis.ornl.gov,TRUE
+console-openshift-console.apps.marble.ccs.ornl.gov,TRUE
 metrology.ornl.gov,TRUE
 metweb.ornl.gov,TRUE
 mnc-qa.ornl.gov,TRUE
@@ -9986,7 +9977,7 @@ status.sns.ornl.gov,TRUE
 stem.ornl.gov,TRUE
 study-volunteers.ornl.gov,TRUE
 subcontractorheld.ornl.gov,TRUE
-swc.tennessee.edu,TRUE
+swc.utk.edu,TRUE
 sysdig.granite.ccs.ornl.gov,TRUE
 tasmanian.ornl.gov,TRUE
 teem.ornl.gov,TRUE
@@ -10170,7 +10161,6 @@ dami.army.pentagon.mil,TRUE
 state.gov,TRUE
 assets.performance.gov,TRUE
 cms.permits.performance.gov,TRUE
-data.permits.performance.gov,TRUE
 performance.gov,TRUE
 permits.performance.gov,TRUE
 staging.performance.gov,TRUE
@@ -10217,7 +10207,6 @@ casarepo.pnnl.gov,TRUE
 earthandenergy.pnnl.gov,TRUE
 cmvista.pnnl.gov,TRUE
 csam.pnnl.gov,TRUE
-csi.pnnl.gov,TRUE
 curie.pnnl.gov,TRUE
 data.pnnl.gov,TRUE
 ddtsweb.pnnl.gov,TRUE
@@ -10240,10 +10229,10 @@ nsddportal.pnnl.gov,TRUE
 nsddsvfgapp.pnnl.gov,TRUE
 nsddte.pnnl.gov,TRUE
 orslearn.pnnl.gov,TRUE
+flickr.com,TRUE
 programmatic-events.pnnl.gov,TRUE
 raft-model.pnnl.gov,TRUE
 rcdemo.pnnl.gov,TRUE
-reside.pnnl.gov,TRUE
 retuning.pnnl.gov,TRUE
 socrates.pnnl.gov,TRUE
 start-development.pnnl.gov,TRUE
@@ -10337,7 +10326,6 @@ cdn.recreation.gov,TRUE
 sso.recreation.gov,TRUE
 manage-cdn.recreation.gov,TRUE
 manage.recreation.gov,TRUE
-mobile.recreation.gov,TRUE
 partners.recreation.gov,TRUE
 ridb.recreation.gov,TRUE
 crn.reentry.gov,TRUE
@@ -10380,13 +10368,10 @@ reporting.sam.gov,TRUE
 asp.samhsa.gov,TRUE
 bgas.samhsa.gov,TRUE
 buprenorphine.samhsa.gov,TRUE
-datafiles.samhsa.gov,TRUE
 datatools.samhsa.gov,TRUE
 dawn.samhsa.gov,TRUE
 docsite.samhsa.gov,TRUE
-dpt2.samhsa.gov,TRUE
 externallinks.samhsa.gov,TRUE
-findtreatment.gov,TRUE
 info.nsumhss.samhsa.gov,TRUE
 library.samhsa.gov,TRUE
 ncsacw.samhsa.gov,TRUE
@@ -10404,7 +10389,6 @@ spars-signin.samhsa.gov,TRUE
 spars.samhsa.gov,TRUE
 spars-sts.samhsa.gov,TRUE
 spars-ta.samhsa.gov,TRUE
-spars-tta.samhsa.gov,TRUE
 spars-upload-csat.samhsa.gov,TRUE
 store.samhsa.gov,TRUE
 858checklist.sandia.gov,TRUE
@@ -10412,6 +10396,7 @@ store.samhsa.gov,TRUE
 access.sandia.gov,TRUE
 anywhere.sandia.gov,TRUE
 sso.sandia.gov,TRUE
+autonomy.sandia.gov,TRUE
 bioinformatics.sandia.gov,TRUE
 capgradsmobile.sandia.gov,TRUE
 casa.sandia.gov,TRUE
@@ -10443,7 +10428,8 @@ ick.sandia.gov,TRUE
 imr.sandia.gov,TRUE
 infod-ng.sandia.gov,TRUE
 infoexchange.sandia.gov,TRUE
-ktf.sandia.gov,TRUE
+jastoolbox.sandia.gov,TRUE
+ldesconsortium.sandia.gov,TRUE
 ldes-tool.sandia.gov,TRUE
 ldrd3.sandia.gov,TRUE
 maccs.sandia.gov,TRUE
@@ -10453,6 +10439,7 @@ modsimtoolsdownloads.sandia.gov,TRUE
 modsimtools.sandia.gov,TRUE
 mysite.sandia.gov,TRUE
 neuroscience.sandia.gov,TRUE
+nick.sandia.gov,TRUE
 nirp.sandia.gov,TRUE
 nsr-chip.sandia.gov,TRUE
 nwisbilling.sandia.gov,TRUE
@@ -10469,7 +10456,6 @@ rproxy.sandia.gov,TRUE
 rp.sandia.gov,TRUE
 s3c.sandia.gov,TRUE
 saltmineapi.sandia.gov,TRUE
-samsapidev.sandia.gov,TRUE
 samsapiqual.sandia.gov,TRUE
 samsdev.sandia.gov,TRUE
 samsqual.sandia.gov,TRUE
@@ -10483,10 +10469,14 @@ energy.sandia.gov,TRUE
 storms.sandia.gov,TRUE
 suns.sandia.gov,TRUE
 snlb2c007.b2clogin.com,TRUE
+teamforge.sandia.gov,TRUE
 thunderbirdhacks.sandia.gov,TRUE
 tracktable.sandia.gov,TRUE
+ttr.sandia.gov,TRUE
+umbra.sandia.gov,TRUE
 vanguard.sandia.gov,TRUE
 vorocrust.sandia.gov,TRUE
+wastewater.sandia.gov,TRUE
 waterpower.sandia.gov,TRUE
 xraise.sandia.gov,TRUE
 z-beamlet.sandia.gov,TRUE
@@ -10754,6 +10744,7 @@ fs.srs.gov,TRUE
 proteus.srs.gov,TRUE
 public.srs.gov,TRUE
 ra.srs.gov,TRUE
+ssab.gov,TRUE
 updates.ssab.gov,TRUE
 choosework.ssa.gov,TRUE
 secure.ssa.gov,TRUE
@@ -10827,7 +10818,6 @@ fam.state.gov,TRUE
 findit.state.gov,TRUE
 foia.state.gov,TRUE
 fojems.state.gov,TRUE
-fsiapps.state.gov,TRUE
 gaborone.ilea.state.gov,TRUE
 go.state.gov,TRUE
 gpaitstaging.state.gov,TRUE
@@ -10925,6 +10915,7 @@ tox21.gov,TRUE
 access.trade.gov,TRUE
 developer.trade.gov,TRUE
 trade.gov,TRUE
+trade.gov,TRUE
 enterpriseregistration.trade.gov,TRUE
 legacy.trade.gov,TRUE
 ngn.trade.gov,TRUE
@@ -10942,6 +10933,7 @@ data.transportation.gov,TRUE
 www7.transportation.gov,TRUE
 orsuat.ofac.treas.gov,TRUE
 devpki.treas.gov,TRUE
+devwc.treas.gov,TRUE
 ofaclicensing.ofac.treas.gov,TRUE
 ofaclicensinguat.ofac.treas.gov,TRUE
 occ.treas.gov,TRUE
@@ -10969,7 +10961,6 @@ arc.fiscal.treasury.gov,TRUE
 devpki.treasury.gov,TRUE
 dev.tei.treasury.gov,TRUE
 dev.treasury.gov,TRUE
-devwc.treas.gov,TRUE
 usdirectexpress.com,TRUE
 edit.fiscal.treasury.gov,TRUE
 edit.ofac.treasury.gov,TRUE
@@ -11194,6 +11185,7 @@ kiteworks.ttb.gov,TRUE
 myttbaccount.ttb.gov,TRUE
 my.ttb.gov,TRUE
 test-knock.ttb.gov,TRUE
+test-my.ttb.gov,TRUE
 ttb.gov,TRUE
 ttlplus.gov,TRUE
 auth.tva.com,TRUE
@@ -11247,6 +11239,7 @@ acquisitions.uat.usajobs.gov,TRUE
 ac.test.usajobs.gov,TRUE
 actuary.test.usajobs.gov,TRUE
 actuary.uat.usajobs.gov,TRUE
+actuary.usajobs.gov,TRUE
 ac.uat.usajobs.gov,TRUE
 ac.usajobs.gov,TRUE
 adherents.usajobs.gov,TRUE
@@ -11528,7 +11521,6 @@ myusda-rd.usajobs.gov,TRUE
 myusda.usajobs.gov,TRUE
 myusgsi.usajobs.gov,TRUE
 narai.usajobs.gov,TRUE
-nara.usajobs.gov,TRUE
 nasai.usajobs.gov,TRUE
 nasa.usajobs.gov,TRUE
 nationalguardbureau.usajobs.gov,TRUE
@@ -11631,7 +11623,6 @@ ssai.uat.usajobs.gov,TRUE
 ssai.usajobs.gov,TRUE
 ssapathways.usajobs.gov,TRUE
 ssa.usajobs.gov,TRUE
-ssp.usajobs.gov,TRUE
 state.test.usajobs.gov,TRUE
 state.uat.usajobs.gov,TRUE
 state.usajobs.gov,TRUE
@@ -11675,6 +11666,7 @@ usff.usajobs.gov,TRUE
 usgsi.usajobs.gov,TRUE
 usgs.usajobs.gov,TRUE
 usmc.usajobs.gov,TRUE
+usms.usajobs.gov,TRUE
 usphs.usajobs.gov,TRUE
 uspp.usajobs.gov,TRUE
 uspto.usajobs.gov,TRUE
@@ -11758,6 +11750,7 @@ dco.uscg.mil,TRUE
 forcecom.uscg.mil,TRUE
 hcm.direct-access.uscg.mil,TRUE
 history.uscg.mil,TRUE
+iperms.mymilrecord.uscg.mil,TRUE
 mycg.uscg.mil,TRUE
 news.uscg.mil,TRUE
 nrc.uscg.mil,TRUE
@@ -11776,17 +11769,16 @@ edit.staging.uscis.gov,TRUE
 edit.testint.uscis.gov,TRUE
 edit.uscis.gov,TRUE
 egov.uscis.gov,TRUE
-idp.uscis.gov,TRUE
 externaltest.idp.uscis.gov,TRUE
 fedhrnavigator.uscis.gov,TRUE
 first.uscis.gov,TRUE
+idp.uscis.gov,TRUE
 myaccount.uscis.gov,TRUE
 myeverify.uscis.gov,TRUE
 my.uscis.gov,TRUE
 nonprod-everify.uscis.gov,TRUE
 piv-fedhrnavigator.uscis.gov,TRUE
 preview.uscis.gov,TRUE
-stage-everify.uscis.gov,TRUE
 staging.uscis.gov,TRUE
 testint.uscis.gov,TRUE
 bm.usconsulate.gov,TRUE
@@ -12050,7 +12042,6 @@ help.nfc.usda.gov,TRUE
 hemp.ams.usda.gov,TRUE
 usda-inv.secureocp.com,TRUE
 inciweb.fs2c.usda.gov,TRUE
-inciweb-stg.fs2c.usda.gov,TRUE
 infosys.ars.usda.gov,TRUE
 insight.edc.usda.gov,TRUE
 intranet.usda.gov,TRUE
@@ -12131,6 +12122,7 @@ rma.usda.gov,TRUE
 sandbox.fpacbc.usda.gov,TRUE
 sandbox.fsa.usda.gov,TRUE
 sb.nass.usda.gov,TRUE
+scientificdiscoveries.ars.usda.gov,TRUE
 scinet.usda.gov,TRUE
 sdmdataaccess.nrcs.usda.gov,TRUE
 sdmdataaccess.sc.egov.usda.gov,TRUE
@@ -12138,7 +12130,6 @@ sd-prod.ars.usda.gov,TRUE
 sd-staging-cdn.ars.usda.gov,TRUE
 search.ers.usda.gov,TRUE
 seduat.fna.edc.usda.gov,TRUE
-service-portal.ocio.edc.usda.gov,TRUE
 snaped.prod.usda.gov,TRUE
 snapqcs.fns.usda.gov,TRUE
 snapqcs-uat.fns.usda.gov,TRUE
@@ -12151,7 +12142,6 @@ symbols.fs2c.usda.gov,TRUE
 teamnutrition.usda.gov,TRUE
 techreg.sc.egov.usda.gov,TRUE
 techreg.usda.gov,TRUE
-scientificdiscoveries.ars.usda.gov,TRUE
 tips.nfc.usda.gov,TRUE
 tips.train.nfc.usda.gov,TRUE
 trainfgis.ams.usda.gov,TRUE
@@ -12159,7 +12149,6 @@ training-portal.nifa.usda.gov,TRUE
 train.nfc.usda.gov,TRUE
 transfer.fns.usda.gov,TRUE
 trn.insight.edc.usda.gov,TRUE
-uatpstrainingtracker.fns.usda.gov,TRUE
 usbiotechnologyregulation.mrp.usda.gov,TRUE
 usdagta.nfc.usda.gov,TRUE
 usdalinc.sc.egov.usda.gov,TRUE
@@ -12195,7 +12184,6 @@ diversiontest.usdoj.gov,TRUE
 dojlogin-test.usdoj.gov,TRUE
 esip.enrd.usdoj.gov,TRUE
 esp.usdoj.gov,TRUE
-justicegrants.usdoj.gov,TRUE
 mx-jdcw.usdoj.gov,TRUE
 portal.cops.usdoj.gov,TRUE
 pps.esp.usdoj.gov,TRUE
@@ -12233,12 +12221,15 @@ by.usembassy.gov,TRUE
 bz.usembassy.gov,TRUE
 ca.usembassy.gov,TRUE
 cf.usembassy.gov,TRUE
+cg.usembassy.gov,TRUE
 ch.usembassy.gov,TRUE
+ci.usembassy.gov,TRUE
 cl.usembassy.gov,TRUE
 cm.usembassy.gov,TRUE
 cn.usembassy.gov,TRUE
 usembassy.gov,TRUE
 co.usembassy.gov,TRUE
+cr.usembassy.gov,TRUE
 cu.usembassy.gov,TRUE
 cv.usembassy.gov,TRUE
 cy.usembassy.gov,TRUE
@@ -12279,7 +12270,6 @@ ir.usembassy.gov,TRUE
 is.usembassy.gov,TRUE
 it.usembassy.gov,TRUE
 jm.usembassy.gov,TRUE
-jo.usembassy.gov,TRUE
 jp.usembassy.gov,TRUE
 ke.usembassy.gov,TRUE
 kg.usembassy.gov,TRUE
@@ -12306,6 +12296,7 @@ mk.usembassy.gov,TRUE
 ml.usembassy.gov,TRUE
 mm.usembassy.gov,TRUE
 mn.usembassy.gov,TRUE
+mr.usembassy.gov,TRUE
 mt.usembassy.gov,TRUE
 mu.usembassy.gov,TRUE
 mv.usembassy.gov,TRUE
@@ -12408,7 +12399,6 @@ cmgds.marine.usgs.gov,TRUE
 cmt.usgs.gov,TRUE
 energy.usgs.gov,TRUE
 code.usgs.gov,TRUE
-colorado-river-portal.usgs.gov,TRUE
 cotuit.er.usgs.gov,TRUE
 co.waterdata.usgs.gov,TRUE
 pubs.usgs.gov,TRUE
@@ -12432,6 +12422,7 @@ earthnow.usgs.gov,TRUE
 earthshots.usgs.gov,TRUE
 edcftp.cr.usgs.gov,TRUE
 edcintl.cr.usgs.gov,TRUE
+edclpdsftp.cr.usgs.gov,TRUE
 eddn.usgs.gov,TRUE
 edna.usgs.gov,TRUE
 eebulk.cr.usgs.gov,TRUE
@@ -12453,6 +12444,7 @@ geology.cr.usgs.gov,TRUE
 geonarrative.usgs.gov,TRUE
 geo-nsdi.er.usgs.gov,TRUE
 gfl.usgs.gov,TRUE
+gis1.usgs.gov,TRUE
 gis-beta.usgs.gov,TRUE
 gis.usgs.gov,TRUE
 glovis-cloud.usgs.gov,TRUE
@@ -12807,7 +12799,6 @@ tmidm.uspto.gov,TRUE
 tmng-al.uspto.gov,TRUE
 tmog.uspto.gov,TRUE
 tmsearch.uspto.gov,TRUE
-trademarkcenter.uspto.gov,TRUE
 tsdrapi.uspto.gov,TRUE
 tsdrsec-fqt.etc.uspto.gov,TRUE
 tsdrsec-sit.etc.uspto.gov,TRUE
@@ -12818,7 +12809,6 @@ ttacts.uspto.gov,TRUE
 vendors.uspto.gov,TRUE
 vpnportal.uspto.gov,TRUE
 www-search-aws.uspto.gov,TRUE
-www-search.uspto.gov,TRUE
 ida.ussc.gov,TRUE
 ncfi.usss.gov,TRUE
 usdollars.usss.gov,TRUE
@@ -12839,7 +12829,6 @@ department.va.gov,TRUE
 amputation.research.va.gov,TRUE
 ams.eauth.va.gov,TRUE
 annarbor.hsrd.research.va.gov,TRUE
-annarbor.research.va.gov,TRUE
 api.va.gov,TRUE
 mobile.va.gov,TRUE
 aptcenter.research.va.gov,TRUE
@@ -12906,7 +12895,6 @@ herc.research.va.gov,TRUE
 hiv.va.gov,TRUE
 hospitalcompare.va.gov,TRUE
 houston.hsrd.research.va.gov,TRUE
-ccdor.research.va.gov,TRUE
 hsrd.research.va.gov,TRUE
 innovation.va.gov,TRUE
 benefits.va.gov,TRUE
@@ -12929,6 +12917,7 @@ nutrition.va.gov,TRUE
 nynj.va.gov,TRUE
 oedca.va.gov,TRUE
 osp.va.gov,TRUE
+parkinsons.va.gov,TRUE
 pathfinder.va.gov,TRUE
 patientcare.va.gov,TRUE
 patientsafety.va.gov,TRUE
@@ -12967,7 +12956,6 @@ ptsd.va.gov,TRUE
 publichealth.va.gov,TRUE
 raportal.vpn.va.gov,TRUE
 rcv.va.gov,TRUE
-rehab.va.gov,TRUE
 research.iowa-city.med.va.gov,TRUE
 cindrr.research.va.gov,TRUE
 ruralhealth.va.gov,TRUE
@@ -12995,7 +12983,6 @@ vacsp.research.va.gov,TRUE
 vaforvets.va.gov,TRUE
 vavirtualofficedev.vpn.va.gov,TRUE
 vavirtualoffice.vpn.va.gov,TRUE
-vetcenter.va.gov,TRUE
 veteranfeedback.va.gov,TRUE
 veteransfeedback.va.gov,TRUE
 veteranshealthlibrary.va.gov,TRUE
@@ -13012,6 +12999,7 @@ wiki.mobilehealth.va.gov,TRUE
 win.mdm.va.gov,TRUE
 win.test.mdm.va.gov,TRUE
 wpadmin.va.gov,TRUE
+yourit.va.gov,TRUE
 vaoig.gov,TRUE
 dev.vcf.gov,TRUE
 prod.vcf.gov,TRUE
@@ -13047,7 +13035,6 @@ washington300.gov,TRUE
 airquality.weather.gov,TRUE
 api.weather.gov,TRUE
 beta.weather.gov,TRUE
-dev-spot-ak.weather.gov,TRUE
 dev-spot.weather.gov,TRUE
 digital.weather.gov,TRUE
 ocean.weather.gov,TRUE
